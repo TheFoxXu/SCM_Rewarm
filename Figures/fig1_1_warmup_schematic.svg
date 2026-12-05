@@ -1,0 +1,861 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.740157pt" height="232.440945pt" viewBox="0 0 518.740157 232.440945" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T11:32:17.184858</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 232.440945 
+L 518.740157 232.440945 
+L 518.740157 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 274.621039 170.766614 
+L 500.335257 170.766614 
+Q 505.41891 170.766614 505.41891 165.807874 
+L 505.41891 53.740346 
+Q 505.41891 48.781606 500.335257 48.781606 
+L 274.621039 48.781606 
+Q 269.537386 48.781606 269.537386 53.740346 
+L 269.537386 165.807874 
+Q 269.537386 170.766614 274.621039 170.766614 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #f8fafc; stroke-dasharray: 4.625,2; stroke-dashoffset: 0; stroke: #475569; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 257.336617 217.874646 
+L 257.336617 18.533291 
+" clip-path="url(#p0b2039ddf5)" style="fill: none; stroke-dasharray: 0.9,1.485; stroke-dashoffset: 0; stroke: #cbd5e1; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 15.354709 60.186709 
+L 246.15258 60.186709 
+Q 249.202772 60.186709 249.202772 57.211465 
+L 249.202772 33.409512 
+Q 249.202772 30.434268 246.15258 30.434268 
+L 15.354709 30.434268 
+Q 12.304517 30.434268 12.304517 33.409512 
+L 12.304517 57.211465 
+Q 12.304517 60.186709 15.354709 60.186709 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #f8fafc; stroke: #94a3b8; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 15.863074 126.633827 
+L 245.644214 126.633827 
+Q 249.202772 126.633827 249.202772 123.162709 
+L 249.202772 80.517543 
+Q 249.202772 77.046425 245.644214 77.046425 
+L 15.863074 77.046425 
+Q 12.304517 77.046425 12.304517 80.517543 
+L 12.304517 123.162709 
+Q 12.304517 126.633827 15.863074 126.633827 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #ecfdf5; stroke: #0f766e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 15.863074 216.882898 
+L 245.644214 216.882898 
+Q 249.202772 216.882898 249.202772 213.41178 
+L 249.202772 146.964661 
+Q 249.202772 143.493543 245.644214 143.493543 
+L 15.863074 143.493543 
+Q 12.304517 143.493543 12.304517 146.964661 
+L 12.304517 213.41178 
+Q 12.304517 216.882898 15.863074 216.882898 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #eff6ff; stroke: #1d4ed8; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 290.380365 159.361512 
+L 484.575931 159.361512 
+Q 488.134488 159.361512 488.134488 155.890394 
+L 488.134488 77.542299 
+Q 488.134488 74.071181 484.575931 74.071181 
+L 290.380365 74.071181 
+Q 286.821808 74.071181 286.821808 77.542299 
+L 286.821808 155.890394 
+Q 286.821808 159.361512 290.380365 159.361512 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #ffffff; stroke: #163a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 275.63777 215.89115 
+L 499.318526 215.89115 
+Q 502.368718 215.89115 502.368718 212.915906 
+L 502.368718 194.072693 
+Q 502.368718 191.097449 499.318526 191.097449 
+L 275.63777 191.097449 
+Q 272.587578 191.097449 272.587578 194.072693 
+L 272.587578 212.915906 
+Q 272.587578 215.89115 275.63777 215.89115 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #fef3c7; stroke: #b45309; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start" x="11.287786" y="14.283682" transform="rotate(-0 11.287786 14.283682)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Songti SC', 'Times New Roman', 'Arial', 'DejaVu Sans', serif; text-anchor: start; fill: #163a5f" x="25.522016" y="14.957545" transform="rotate(-0 25.522016 14.957545)">两阶段热氦强制复温工艺拆解</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman'; text-anchor: start" x="267.503924" y="14.283682" transform="rotate(-0 267.503924 14.283682)">b</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Songti SC', 'Times New Roman', 'Arial', 'DejaVu Sans', serif; text-anchor: start; fill: #163a5f" x="281.738154" y="14.957545" transform="rotate(-0 281.738154 14.957545)">单相热氦吹扫开口控制体模型</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC', 'Times New Roman', 'Arial', 'DejaVu Sans', serif; text-anchor: middle; fill: #475569" x="130.753644" y="43.75991" transform="rotate(-0 130.753644 43.75991)">前置准备：磁体失超泄能 / 退磁与重力或压差主排液</text>
+   </g>
+   <g id="text_6">
+    <!-- 残留液氦质量 $m_{\mathrm{LHe}}$，冷质量初温 $T_c$（$1.9$–$4.5\ \mathrm{K}$） -->
+    <g style="fill: #4b5563" transform="translate(54.922644 56.086346)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">残</tspan>
+      <tspan x="6.890533" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">留</tspan>
+      <tspan x="13.781067" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">液</tspan>
+      <tspan x="20.6716" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">氦</tspan>
+      <tspan x="27.562134" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">质</tspan>
+      <tspan x="34.452667" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">量</tspan>
+      <tspan x="41.343201" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563"> </tspan>
+      <tspan x="56.922435" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">，</tspan>
+      <tspan x="63.812969" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">冷</tspan>
+      <tspan x="70.703502" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">质</tspan>
+      <tspan x="77.594036" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">量</tspan>
+      <tspan x="84.484569" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">初</tspan>
+      <tspan x="91.375103" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">温</tspan>
+      <tspan x="98.265636" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563"> </tspan>
+      <tspan x="106.27149" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">（</tspan>
+      <tspan x="121.775198" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">–</tspan>
+      <tspan x="144.553843" y="-0.5625" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">）</tspan>
+      <tspan x="43.065842" y="-0.5625" style="font-style: italic; font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">m</tspan>
+      <tspan x="99.988277" y="-0.5625" style="font-style: italic; font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">T</tspan>
+      <tspan x="48.040802" y="0.4725" style="font-size: 4.83px; font-family: 'STIXGeneral'; fill: #4b5563">L</tspan>
+      <tspan x="50.987881" y="0.4725" style="font-size: 4.83px; font-family: 'STIXGeneral'; fill: #4b5563">H</tspan>
+      <tspan x="54.470354" y="0.4725" style="font-size: 4.83px; font-family: 'STIXGeneral'; fill: #4b5563">e</tspan>
+      <tspan x="103.819408" y="0.4725" style="font-style: italic; font-size: 4.83px; font-family: 'STIXGeneral'; fill: #4b5563">c</tspan>
+      <tspan x="113.162023" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">1</tspan>
+      <tspan x="116.60729" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">.</tspan>
+      <tspan x="118.329931" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">9</tspan>
+      <tspan x="128.665731" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">4</tspan>
+      <tspan x="132.110998" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">.</tspan>
+      <tspan x="133.833639" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">5</tspan>
+      <tspan x="139.578883" y="-0.5625" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">K</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 130.753644 62.682906 
+Q 130.753644 68.368194 130.753644 73.038878 
+" style="fill: none; stroke: #475569; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 132.953644 70.038878 
+L 130.753644 73.038878 
+L 128.553644 70.038878 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <!-- 阶段一：残余液氦定压汽化（$\Upsilon = m_{\mathrm{GHe},1}/m_{\mathrm{LHe}}$） -->
+    <g style="fill: #0f766e" transform="translate(18.404901 89.74728)">
+     <text>
+      <tspan x="0" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">阶</tspan>
+      <tspan x="7.499939" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">段</tspan>
+      <tspan x="14.999878" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">一</tspan>
+      <tspan x="22.499817" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">：</tspan>
+      <tspan x="29.999756" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">残</tspan>
+      <tspan x="37.499695" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">余</tspan>
+      <tspan x="44.999634" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">液</tspan>
+      <tspan x="52.499573" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">氦</tspan>
+      <tspan x="59.999512" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">定</tspan>
+      <tspan x="67.499451" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">压</tspan>
+      <tspan x="74.99939" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">汽</tspan>
+      <tspan x="82.499329" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">化</tspan>
+      <tspan x="89.999268" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">（</tspan>
+      <tspan x="148.870015" y="-0.078125" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #0f766e">）</tspan>
+      <tspan x="97.499207" y="-0.078125" style="font-size: 7.5px; font-family: 'STIXGeneral'; fill: #0f766e">Υ</tspan>
+      <tspan x="104.414154" y="-0.078125" style="font-size: 7.5px; font-family: 'STIXGeneral'; fill: #0f766e">=</tspan>
+      <tspan x="131.703427" y="-0.078125" style="font-size: 7.5px; font-family: 'STIXGeneral'; fill: #0f766e">/</tspan>
+      <tspan x="111.051605" y="-0.078125" style="font-style: italic; font-size: 7.5px; font-family: 'STIXGeneral'; fill: #0f766e">m</tspan>
+      <tspan x="133.788403" y="-0.078125" style="font-style: italic; font-size: 7.5px; font-family: 'STIXGeneral'; fill: #0f766e">m</tspan>
+      <tspan x="116.466553" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">G</tspan>
+      <tspan x="120.257016" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">H</tspan>
+      <tspan x="124.047479" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">e</tspan>
+      <tspan x="126.378459" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">,</tspan>
+      <tspan x="128.740948" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">1</tspan>
+      <tspan x="139.203351" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">L</tspan>
+      <tspan x="142.411072" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">H</tspan>
+      <tspan x="146.201535" y="1.046875" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #0f766e">e</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- • 吸热负荷：$\lambda + \Delta h_{\mathrm{sub}}(T_c)$（常压 $T_s=4.2238\ \mathrm{K}$，$\lambda=20.564\ \mathrm{kJ/kg}$） -->
+    <g style="fill: #111827" transform="translate(18.404901 103.936126)">
+     <text>
+      <tspan x="0" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">•</tspan>
+      <tspan x="2.317627" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="3.954376" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">吸</tspan>
+      <tspan x="10.501358" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="17.04834" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">负</tspan>
+      <tspan x="23.595322" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">荷</tspan>
+      <tspan x="30.142303" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">：</tspan>
+      <tspan x="71.783211" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">（</tspan>
+      <tspan x="78.330192" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">常</tspan>
+      <tspan x="84.877174" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">压</tspan>
+      <tspan x="91.424156" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="130.797585" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">，</tspan>
+      <tspan x="181.717764" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">）</tspan>
+      <tspan x="36.689285" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">λ</tspan>
+      <tspan x="51.519399" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">h</tspan>
+      <tspan x="63.633392" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="93.060905" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="137.344567" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">λ</tspan>
+      <tspan x="40.997805" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">+</tspan>
+      <tspan x="46.792485" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">Δ</tspan>
+      <tspan x="61.453246" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">(</tspan>
+      <tspan x="69.603065" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">)</tspan>
+      <tspan x="100.088515" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">=</tspan>
+      <tspan x="105.883195" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">4</tspan>
+      <tspan x="109.156678" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">.</tspan>
+      <tspan x="110.793427" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">2</tspan>
+      <tspan x="114.066911" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">2</tspan>
+      <tspan x="117.340394" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">3</tspan>
+      <tspan x="120.613877" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">8</tspan>
+      <tspan x="126.070672" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">K</tspan>
+      <tspan x="141.653087" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">=</tspan>
+      <tspan x="147.447767" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">2</tspan>
+      <tspan x="150.72125" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="153.994734" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">.</tspan>
+      <tspan x="155.631483" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">5</tspan>
+      <tspan x="158.904966" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">6</tspan>
+      <tspan x="162.17845" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">4</tspan>
+      <tspan x="167.635244" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">k</tspan>
+      <tspan x="170.908728" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">J</tspan>
+      <tspan x="173.350744" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">/</tspan>
+      <tspan x="175.170797" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">k</tspan>
+      <tspan x="178.444281" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">g</tspan>
+      <tspan x="54.792882" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">s</tspan>
+      <tspan x="56.57562" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">u</tspan>
+      <tspan x="58.867058" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">b</tspan>
+      <tspan x="67.273513" y="0.123125" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">c</tspan>
+      <tspan x="96.701027" y="0.123125" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">s</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- • 热氦显热高达潜热约 $75$ 倍，理论耗氦占全过程 $&lt;0.3\%$ -->
+    <g style="fill: #111827" transform="translate(18.404901 117.951598)">
+     <text>
+      <tspan x="0" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">•</tspan>
+      <tspan x="2.317627" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="3.954376" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="10.501358" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">氦</tspan>
+      <tspan x="17.04834" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">显</tspan>
+      <tspan x="23.595322" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="30.142303" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">高</tspan>
+      <tspan x="36.689285" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">达</tspan>
+      <tspan x="43.236267" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">潜</tspan>
+      <tspan x="49.783249" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="56.330231" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">约</tspan>
+      <tspan x="62.877213" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="71.060928" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="72.697678" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">倍</tspan>
+      <tspan x="79.244659" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">，</tspan>
+      <tspan x="85.791641" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">理</tspan>
+      <tspan x="92.338623" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">论</tspan>
+      <tspan x="98.885605" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">耗</tspan>
+      <tspan x="105.432587" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">氦</tspan>
+      <tspan x="111.979568" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">占</tspan>
+      <tspan x="118.52655" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">全</tspan>
+      <tspan x="125.073532" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">过</tspan>
+      <tspan x="131.620514" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">程</tspan>
+      <tspan x="138.167496" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="64.513962" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">7</tspan>
+      <tspan x="67.787445" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">5</tspan>
+      <tspan x="141.114245" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">&lt;</tspan>
+      <tspan x="146.908925" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="150.182408" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">.</tspan>
+      <tspan x="151.819158" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">3</tspan>
+      <tspan x="155.092641" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">%</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 130.753644 129.130025 
+Q 130.753644 134.815312 130.753644 139.485996 
+" style="fill: none; stroke: #0f766e; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 132.953644 136.485996 
+L 130.753644 139.485996 
+L 128.553644 136.485996 
+z
+" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <!-- 阶段二：干态复合冷质量升温（$\sigma = m_{\mathrm{GHe},2}/m_e$） -->
+    <g style="fill: #1d4ed8" transform="translate(18.404901 156.194398)">
+     <text>
+      <tspan x="0" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">阶</tspan>
+      <tspan x="7.499939" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">段</tspan>
+      <tspan x="14.999878" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">二</tspan>
+      <tspan x="22.499817" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">：</tspan>
+      <tspan x="29.999756" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">干</tspan>
+      <tspan x="37.499695" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">态</tspan>
+      <tspan x="44.999634" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">复</tspan>
+      <tspan x="52.499573" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">合</tspan>
+      <tspan x="59.999512" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">冷</tspan>
+      <tspan x="67.499451" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">质</tspan>
+      <tspan x="74.99939" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">量</tspan>
+      <tspan x="82.499329" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">升</tspan>
+      <tspan x="89.999268" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">温</tspan>
+      <tspan x="97.499207" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">（</tspan>
+      <tspan x="147.691792" y="-0.0625" style="font-weight: 700; font-size: 7.5px; font-family: 'Songti SC'; fill: #1d4ed8">）</tspan>
+      <tspan x="104.999146" y="-0.0625" style="font-style: italic; font-size: 7.5px; font-family: 'STIXGeneral'; fill: #1d4ed8">σ</tspan>
+      <tspan x="116.871567" y="-0.0625" style="font-style: italic; font-size: 7.5px; font-family: 'STIXGeneral'; fill: #1d4ed8">m</tspan>
+      <tspan x="139.608365" y="-0.0625" style="font-style: italic; font-size: 7.5px; font-family: 'STIXGeneral'; fill: #1d4ed8">m</tspan>
+      <tspan x="110.234116" y="-0.0625" style="font-size: 7.5px; font-family: 'STIXGeneral'; fill: #1d4ed8">=</tspan>
+      <tspan x="137.523389" y="-0.0625" style="font-size: 7.5px; font-family: 'STIXGeneral'; fill: #1d4ed8">/</tspan>
+      <tspan x="122.286514" y="1.0625" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #1d4ed8">G</tspan>
+      <tspan x="126.076978" y="1.0625" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #1d4ed8">H</tspan>
+      <tspan x="129.867441" y="1.0625" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #1d4ed8">e</tspan>
+      <tspan x="132.198421" y="1.0625" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #1d4ed8">,</tspan>
+      <tspan x="134.56091" y="1.0625" style="font-size: 5.25px; font-family: 'STIXGeneral'; fill: #1d4ed8">2</tspan>
+      <tspan x="145.023312" y="1.0625" style="font-style: italic; font-size: 5.25px; font-family: 'STIXGeneral'; fill: #1d4ed8">e</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- • 温区跨度：$T_s \to 300\ \mathrm{K}$，复合比热 $c_e(T_e)=\sum w_k c_{e,k}(T_e)$ -->
+    <g style="fill: #111827" transform="translate(18.404901 169.75637)">
+     <text>
+      <tspan x="0" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">•</tspan>
+      <tspan x="2.317627" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="3.954376" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">温</tspan>
+      <tspan x="10.501358" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">区</tspan>
+      <tspan x="17.04834" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">跨</tspan>
+      <tspan x="23.595322" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">度</tspan>
+      <tspan x="30.142303" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">：</tspan>
+      <tspan x="67.820069" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">，</tspan>
+      <tspan x="74.367051" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">复</tspan>
+      <tspan x="80.914033" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">合</tspan>
+      <tspan x="87.461015" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">比</tspan>
+      <tspan x="94.007996" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="100.554978" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="36.689285" y="-0.828125" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="102.191728" y="-0.828125" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">c</tspan>
+      <tspan x="109.608285" y="-0.828125" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="130.846717" y="-0.828125" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">w</tspan>
+      <tspan x="137.543106" y="-0.828125" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">c</tspan>
+      <tspan x="149.05719" y="-0.828125" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="40.329407" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">s</tspan>
+      <tspan x="105.098588" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="113.248407" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="135.213554" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">k</tspan>
+      <tspan x="140.449966" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="144.547493" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">k</tspan>
+      <tspan x="152.697312" y="0.154375" style="font-style: italic; font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="43.716894" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">→</tspan>
+      <tspan x="51.089394" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">3</tspan>
+      <tspan x="54.362878" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="57.636361" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="63.093156" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">K</tspan>
+      <tspan x="107.42814" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">(</tspan>
+      <tspan x="115.577959" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">)</tspan>
+      <tspan x="119.068104" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">=</tspan>
+      <tspan x="124.862785" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">∑</tspan>
+      <tspan x="146.877045" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">(</tspan>
+      <tspan x="155.026864" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">)</tspan>
+      <tspan x="142.484768" y="0.154375" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">,</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- • 显热分布：$&lt;50\ \mathrm{K}$ 仅 $1.1\%$–$1.7\%$，$50$–$300\ \mathrm{K}$ 占逾 $98\%$（高温主导） -->
+    <g style="fill: #111827" transform="translate(18.404901 183.935593)">
+     <text>
+      <tspan x="0" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">•</tspan>
+      <tspan x="2.317627" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="3.954376" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">显</tspan>
+      <tspan x="10.501358" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="17.04834" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">分</tspan>
+      <tspan x="23.595322" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">布</tspan>
+      <tspan x="30.142303" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">：</tspan>
+      <tspan x="57.251157" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="58.887906" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">仅</tspan>
+      <tspan x="65.434888" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="80.145948" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">–</tspan>
+      <tspan x="99.76724" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">，</tspan>
+      <tspan x="112.861188" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">–</tspan>
+      <tspan x="136.138845" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="137.775594" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">占</tspan>
+      <tspan x="144.322576" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">逾</tspan>
+      <tspan x="150.869558" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="163.943868" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">（</tspan>
+      <tspan x="170.49085" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">高</tspan>
+      <tspan x="177.037831" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">温</tspan>
+      <tspan x="183.584813" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">主</tspan>
+      <tspan x="190.131795" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">导</tspan>
+      <tspan x="196.678777" y="-0.78125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">）</tspan>
+      <tspan x="37.999285" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">&lt;</tspan>
+      <tspan x="43.793965" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">5</tspan>
+      <tspan x="47.067449" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="52.524244" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">K</tspan>
+      <tspan x="67.071637" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">1</tspan>
+      <tspan x="70.345121" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">.</tspan>
+      <tspan x="71.98187" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">1</tspan>
+      <tspan x="75.255353" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">%</tspan>
+      <tspan x="86.692929" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">1</tspan>
+      <tspan x="89.966413" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">.</tspan>
+      <tspan x="91.603162" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">7</tspan>
+      <tspan x="94.876645" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">%</tspan>
+      <tspan x="106.314222" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">5</tspan>
+      <tspan x="109.587705" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="119.40817" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">3</tspan>
+      <tspan x="122.681653" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="125.955136" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="131.411931" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">K</tspan>
+      <tspan x="152.506307" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">9</tspan>
+      <tspan x="155.77979" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">8</tspan>
+      <tspan x="159.053273" y="-0.78125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">%</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- • 工程约束：结构温差 $\Delta T_{\max}$（如 LHC $\leq 75\ \mathrm{K}$）与热端夹点 $T_{\mathrm{in}}&gt;300\ \mathrm{K}$ -->
+    <g style="fill: #111827" transform="translate(18.404901 197.787315)">
+     <text>
+      <tspan x="0" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">•</tspan>
+      <tspan x="2.317627" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="3.954376" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">工</tspan>
+      <tspan x="10.501358" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">程</tspan>
+      <tspan x="17.04834" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">约</tspan>
+      <tspan x="23.595322" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">束</tspan>
+      <tspan x="30.142303" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">：</tspan>
+      <tspan x="36.689285" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">结</tspan>
+      <tspan x="43.236267" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">构</tspan>
+      <tspan x="49.783249" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">温</tspan>
+      <tspan x="56.330231" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">差</tspan>
+      <tspan x="62.877213" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="81.831655" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">（</tspan>
+      <tspan x="88.378637" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">如</tspan>
+      <tspan x="94.925619" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="96.562368" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">L</tspan>
+      <tspan x="100.333425" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">H</tspan>
+      <tspan x="105.348409" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">C</tspan>
+      <tspan x="109.505743" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="131.704364" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">）</tspan>
+      <tspan x="138.251346" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">与</tspan>
+      <tspan x="144.798327" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">热</tspan>
+      <tspan x="151.345309" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">端</tspan>
+      <tspan x="157.892291" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">夹</tspan>
+      <tspan x="164.439273" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827">点</tspan>
+      <tspan x="170.986255" y="-0.859375" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="64.513962" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">Δ</tspan>
+      <tspan x="112.452492" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">≤</tspan>
+      <tspan x="118.247172" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">7</tspan>
+      <tspan x="121.520656" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">5</tspan>
+      <tspan x="126.97745" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">K</tspan>
+      <tspan x="181.433351" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">&gt;</tspan>
+      <tspan x="187.228031" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">3</tspan>
+      <tspan x="190.501514" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="193.774998" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">0</tspan>
+      <tspan x="199.231792" y="-0.859375" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">K</tspan>
+      <tspan x="69.240875" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="172.623004" y="-0.859375" style="font-style: italic; font-size: 6.55px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="72.880997" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">m</tspan>
+      <tspan x="76.446483" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">a</tspan>
+      <tspan x="78.481285" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">x</tspan>
+      <tspan x="176.263125" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">i</tspan>
+      <tspan x="177.537163" y="0.123125" style="font-size: 4.585px; font-family: 'STIXGeneral'; fill: #111827">n</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- • 收尾策略：升温进气（$305$–$350\ \mathrm{K}$）、电加热或近室温受控破真空 -->
+    <g style="fill: #b45309" transform="translate(18.404901 211.671787)">
+     <text>
+      <tspan x="0" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">•</tspan>
+      <tspan x="2.317627" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309"> </tspan>
+      <tspan x="3.954376" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">收</tspan>
+      <tspan x="10.501358" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">尾</tspan>
+      <tspan x="17.04834" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">策</tspan>
+      <tspan x="23.595322" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">略</tspan>
+      <tspan x="30.142303" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">：</tspan>
+      <tspan x="36.689285" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">升</tspan>
+      <tspan x="43.236267" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">温</tspan>
+      <tspan x="49.783249" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">进</tspan>
+      <tspan x="56.330231" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">气</tspan>
+      <tspan x="62.877213" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">（</tspan>
+      <tspan x="79.244644" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">–</tspan>
+      <tspan x="102.522301" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">）</tspan>
+      <tspan x="109.069283" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">、</tspan>
+      <tspan x="115.616264" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">电</tspan>
+      <tspan x="122.163246" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">加</tspan>
+      <tspan x="128.710228" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">热</tspan>
+      <tspan x="135.25721" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">或</tspan>
+      <tspan x="141.804192" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">近</tspan>
+      <tspan x="148.351173" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">室</tspan>
+      <tspan x="154.898155" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">温</tspan>
+      <tspan x="161.445137" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">受</tspan>
+      <tspan x="167.992119" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">控</tspan>
+      <tspan x="174.539101" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">破</tspan>
+      <tspan x="181.086082" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">真</tspan>
+      <tspan x="187.633064" y="-0.828125" style="font-size: 6.55px; font-family: 'Songti SC'; fill: #b45309">空</tspan>
+      <tspan x="69.424194" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">3</tspan>
+      <tspan x="72.697678" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">0</tspan>
+      <tspan x="75.971161" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">5</tspan>
+      <tspan x="85.791626" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">3</tspan>
+      <tspan x="89.065109" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">5</tspan>
+      <tspan x="92.338593" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">0</tspan>
+      <tspan x="97.795387" y="-0.828125" style="font-size: 6.55px; font-family: 'STIXGeneral'; fill: #b45309">K</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- 绝热控制体边界（暂忽略寄生漏热 $\dot{Q}_{\mathrm{hl}}$，偏保守） -->
+    <g style="fill: #4b5563" transform="translate(327.261378 63.489957)">
+     <text>
+      <tspan x="0" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">绝</tspan>
+      <tspan x="6.890533" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">热</tspan>
+      <tspan x="13.781067" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">控</tspan>
+      <tspan x="20.6716" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">制</tspan>
+      <tspan x="27.562134" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">体</tspan>
+      <tspan x="34.452667" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">边</tspan>
+      <tspan x="41.343201" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">界</tspan>
+      <tspan x="48.233734" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">（</tspan>
+      <tspan x="55.124268" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">暂</tspan>
+      <tspan x="62.014801" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">忽</tspan>
+      <tspan x="68.905334" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">略</tspan>
+      <tspan x="75.795868" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">寄</tspan>
+      <tspan x="82.686401" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">生</tspan>
+      <tspan x="89.576935" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">漏</tspan>
+      <tspan x="96.467468" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">热</tspan>
+      <tspan x="103.358002" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563"> </tspan>
+      <tspan x="114.227366" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">，</tspan>
+      <tspan x="121.117899" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">偏</tspan>
+      <tspan x="128.008433" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">保</tspan>
+      <tspan x="134.898966" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">守</tspan>
+      <tspan x="141.7895" y="-0.871875" style="font-size: 6.9px; font-family: 'Songti SC'; fill: #4b5563">）</tspan>
+      <tspan x="110.246258" y="-2.71875" style="font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">̇</tspan>
+      <tspan x="105.080643" y="-0.871875" style="font-style: italic; font-size: 6.9px; font-family: 'STIXGeneral'; fill: #4b5563">Q</tspan>
+      <tspan x="110.164278" y="0.619626" style="font-size: 4.83px; font-family: 'STIXGeneral'; fill: #4b5563">h</tspan>
+      <tspan x="112.575965" y="0.619626" style="font-size: 4.83px; font-family: 'STIXGeneral'; fill: #4b5563">l</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 293.938923 98.864882 
+L 481.017373 98.864882 
+L 481.017373 80.021669 
+L 293.938923 80.021669 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #dbeafe; stroke: #94a3b8; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 293.938923 120.683339 
+L 481.017373 120.683339 
+L 481.017373 101.840126 
+L 293.938923 101.840126 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #dcfce7; stroke: #94a3b8; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 293.938923 142.501795 
+L 481.017373 142.501795 
+L 481.017373 123.658583 
+L 293.938923 123.658583 
+z
+" clip-path="url(#p0b2039ddf5)" style="fill: #fef3c7; stroke: #94a3b8; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_16">
+    <!-- 温热氦气进口：微元质量 $\mathrm{d}m_f$，进气温度 $T_{\mathrm{in}}$，比焓 $h_G(T_{\mathrm{in}})$ -->
+    <g style="fill: #d62728" transform="translate(305.122961 36.885134)">
+     <text>
+      <tspan x="0" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">温</tspan>
+      <tspan x="7.093674" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">热</tspan>
+      <tspan x="14.187347" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">氦</tspan>
+      <tspan x="21.281021" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">气</tspan>
+      <tspan x="28.374695" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">进</tspan>
+      <tspan x="35.468369" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">口</tspan>
+      <tspan x="42.562042" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">：</tspan>
+      <tspan x="49.655716" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">微</tspan>
+      <tspan x="56.74939" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">元</tspan>
+      <tspan x="63.843063" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">质</tspan>
+      <tspan x="70.936737" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">量</tspan>
+      <tspan x="78.030411" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728"> </tspan>
+      <tspan x="90.172222" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">，</tspan>
+      <tspan x="97.265896" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">进</tspan>
+      <tspan x="104.35957" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">气</tspan>
+      <tspan x="111.453243" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">温</tspan>
+      <tspan x="118.546917" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">度</tspan>
+      <tspan x="125.640591" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728"> </tspan>
+      <tspan x="135.540802" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">，</tspan>
+      <tspan x="142.634476" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">比</tspan>
+      <tspan x="149.728149" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728">焓</tspan>
+      <tspan x="156.821823" y="-0.484375" style="font-weight: 700; font-size: 7.1px; font-family: 'Songti SC'; fill: #d62728"> </tspan>
+      <tspan x="79.803833" y="-0.484375" style="font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">d</tspan>
+      <tspan x="166.046714" y="-0.484375" style="font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">(</tspan>
+      <tspan x="176.535701" y="-0.484375" style="font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">)</tspan>
+      <tspan x="83.350662" y="-0.484375" style="font-style: italic; font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">m</tspan>
+      <tspan x="127.414013" y="-0.484375" style="font-style: italic; font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">T</tspan>
+      <tspan x="158.595245" y="-0.484375" style="font-style: italic; font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">h</tspan>
+      <tspan x="168.408912" y="-0.484375" style="font-style: italic; font-size: 7.1px; font-family: 'STIXGeneral'; fill: #d62728">T</tspan>
+      <tspan x="88.47229" y="0.580625" style="font-style: italic; font-size: 4.97px; font-family: 'STIXGeneral'; fill: #d62728">f</tspan>
+      <tspan x="162.142075" y="0.580625" style="font-style: italic; font-size: 4.97px; font-family: 'STIXGeneral'; fill: #d62728">G</tspan>
+      <tspan x="131.358089" y="0.580625" style="font-size: 4.97px; font-family: 'STIXGeneral'; fill: #d62728">i</tspan>
+      <tspan x="132.738522" y="0.580625" style="font-size: 4.97px; font-family: 'STIXGeneral'; fill: #d62728">n</tspan>
+      <tspan x="172.352989" y="0.580625" style="font-size: 4.97px; font-family: 'STIXGeneral'; fill: #d62728">i</tspan>
+      <tspan x="173.733421" y="0.580625" style="font-size: 4.97px; font-family: 'STIXGeneral'; fill: #d62728">n</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 放热排出冷氦气：出口温度 $T_O$，比焓 $h_G(T_O)$ -->
+    <g style="fill: #1d4ed8" transform="translate(316.810298 185.645465)">
+     <text>
+      <tspan x="0" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">放</tspan>
+      <tspan x="7.296799" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">热</tspan>
+      <tspan x="14.593597" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">排</tspan>
+      <tspan x="21.890396" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">出</tspan>
+      <tspan x="29.187195" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">冷</tspan>
+      <tspan x="36.483994" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">氦</tspan>
+      <tspan x="43.780792" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">气</tspan>
+      <tspan x="51.077591" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">：</tspan>
+      <tspan x="58.37439" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">出</tspan>
+      <tspan x="65.671188" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">口</tspan>
+      <tspan x="72.967987" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">温</tspan>
+      <tspan x="80.264786" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">度</tspan>
+      <tspan x="87.561584" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8"> </tspan>
+      <tspan x="97.459117" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">，</tspan>
+      <tspan x="104.755915" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">比</tspan>
+      <tspan x="112.052714" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8">焓</tspan>
+      <tspan x="119.349513" y="-0.3125" style="font-weight: 700; font-size: 7.3px; font-family: 'Songti SC'; fill: #1d4ed8"> </tspan>
+      <tspan x="89.385788" y="-0.3125" style="font-style: italic; font-size: 7.3px; font-family: 'STIXGeneral'; fill: #1d4ed8">T</tspan>
+      <tspan x="121.173716" y="-0.3125" style="font-style: italic; font-size: 7.3px; font-family: 'STIXGeneral'; fill: #1d4ed8">h</tspan>
+      <tspan x="131.26827" y="-0.3125" style="font-style: italic; font-size: 7.3px; font-family: 'STIXGeneral'; fill: #1d4ed8">T</tspan>
+      <tspan x="93.44281" y="0.7825" style="font-style: italic; font-size: 5.11px; font-family: 'STIXGeneral'; fill: #1d4ed8">O</tspan>
+      <tspan x="124.822123" y="0.7825" style="font-style: italic; font-size: 5.11px; font-family: 'STIXGeneral'; fill: #1d4ed8">G</tspan>
+      <tspan x="135.325292" y="0.7825" style="font-style: italic; font-size: 5.11px; font-family: 'STIXGeneral'; fill: #1d4ed8">O</tspan>
+      <tspan x="128.83843" y="-0.3125" style="font-size: 7.3px; font-family: 'STIXGeneral'; fill: #1d4ed8">(</tspan>
+      <tspan x="139.341599" y="-0.3125" style="font-size: 7.3px; font-family: 'STIXGeneral'; fill: #1d4ed8">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Songti SC', 'Times New Roman', 'Arial', 'DejaVu Sans', serif; text-anchor: middle; fill: #b45309" x="387.478148" y="201.91062" transform="rotate(-0 387.478148 201.91062)">微元能量守恒与热力学第二定律温度序（式 2-1）</text>
+   </g>
+   <g id="text_19">
+    <!-- $m_e c_e(T_e)\,\mathrm{d}T_e = \mathrm{d}m_f\,[h_G(T_{\mathrm{in}})-h_G(T_O)],\qquad T_c \leq T_e \leq T_O &lt; T_{\mathrm{in}}$ -->
+    <g style="fill: #111827" transform="translate(295.089148 212.508535)">
+     <text>
+      <tspan x="0" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">m</tspan>
+      <tspan x="7.966151" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">c</tspan>
+      <tspan x="16.338812" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="30.467963" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="48.925288" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">m</tspan>
+      <tspan x="59.72711" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">h</tspan>
+      <tspan x="69.951878" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="88.902904" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">h</tspan>
+      <tspan x="99.127672" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="130.355127" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="145.117078" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="159.87903" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="176.079209" y="-0.953125" style="font-style: italic; font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">T</tspan>
+      <tspan x="5.336105" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="11.247645" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="20.448065" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="34.577216" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="54.261393" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">f</tspan>
+      <tspan x="63.422484" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">G</tspan>
+      <tspan x="92.598278" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">G</tspan>
+      <tspan x="103.236925" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">O</tspan>
+      <tspan x="134.46438" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">c</tspan>
+      <tspan x="149.226331" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">e</tspan>
+      <tspan x="163.988283" y="0.156875" style="font-style: italic; font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">O</tspan>
+      <tspan x="13.877691" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">(</tspan>
+      <tspan x="23.078111" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">)</tspan>
+      <tspan x="26.772589" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">d</tspan>
+      <tspan x="38.687262" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">=</tspan>
+      <tspan x="45.229914" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">d</tspan>
+      <tspan x="57.26599" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">[</tspan>
+      <tspan x="67.490758" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">(</tspan>
+      <tspan x="78.419131" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">)</tspan>
+      <tspan x="82.360252" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">−</tspan>
+      <tspan x="96.666552" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">(</tspan>
+      <tspan x="107.305199" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">)</tspan>
+      <tspan x="109.766319" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">]</tspan>
+      <tspan x="112.22744" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">,</tspan>
+      <tspan x="138.574426" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">≤</tspan>
+      <tspan x="153.336377" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">≤</tspan>
+      <tspan x="169.536556" y="-0.953125" style="font-size: 7.4px; font-family: 'STIXGeneral'; fill: #111827">&lt;</tspan>
+      <tspan x="74.061131" y="0.156875" style="font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">i</tspan>
+      <tspan x="75.49937" y="0.156875" style="font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">n</tspan>
+      <tspan x="180.188462" y="0.156875" style="font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">i</tspan>
+      <tspan x="181.6267" y="0.156875" style="font-size: 5.18px; font-family: 'STIXGeneral'; fill: #111827">n</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- 超导绕组与高纯铜稳定体（NbTi/Cu、Nb$_3$Sn/Cu） -->
+    <g style="fill: #111827" transform="translate(311.408898 91.772276)">
+     <text>
+      <tspan x="0" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">超</tspan>
+      <tspan x="6.843811" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">导</tspan>
+      <tspan x="13.687622" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">绕</tspan>
+      <tspan x="20.531433" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">组</tspan>
+      <tspan x="27.375244" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">与</tspan>
+      <tspan x="34.219055" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">高</tspan>
+      <tspan x="41.062866" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">纯</tspan>
+      <tspan x="47.906677" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">铜</tspan>
+      <tspan x="54.750488" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">稳</tspan>
+      <tspan x="61.594299" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">定</tspan>
+      <tspan x="68.43811" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">体</tspan>
+      <tspan x="75.281921" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">（</tspan>
+      <tspan x="82.125732" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">N</tspan>
+      <tspan x="87.416" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">b</tspan>
+      <tspan x="90.981628" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">T</tspan>
+      <tspan x="95.204254" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">i</tspan>
+      <tspan x="97.052078" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">/</tspan>
+      <tspan x="100.473984" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">C</tspan>
+      <tspan x="104.819794" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">u</tspan>
+      <tspan x="108.364883" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">、</tspan>
+      <tspan x="115.208694" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">N</tspan>
+      <tspan x="120.498962" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">b</tspan>
+      <tspan x="126.876062" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">S</tspan>
+      <tspan x="130.140558" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">n</tspan>
+      <tspan x="133.781457" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">/</tspan>
+      <tspan x="137.203363" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">C</tspan>
+      <tspan x="141.549173" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">u</tspan>
+      <tspan x="145.094263" y="-0.546875" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">）</tspan>
+      <tspan x="124.172478" y="0.480625" style="font-size: 4.795px; font-family: 'STIXGeneral'; fill: #111827">3</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.85px; font-family: 'Songti SC', 'Times New Roman', 'Arial', 'DejaVu Sans', serif; text-anchor: middle; fill: #111827" x="387.478148" y="113.611068" transform="rotate(-0 387.478148 113.611068)">奥氏体不锈钢氦容器与结构套环（SS 304/316）</text>
+   </g>
+   <g id="text_22">
+    <!-- $\alpha$-铁磁轭 / 钨屏蔽配重 / 玻纤环氧 G10 绝缘 -->
+    <g style="fill: #111827" transform="translate(322.129148 135.409189)">
+     <text>
+      <tspan x="0" y="-0.625" style="font-style: italic; font-size: 6.85px; font-family: 'STIXGeneral'; fill: #111827">α</tspan>
+      <tspan x="3.777786" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">-</tspan>
+      <tspan x="5.919891" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">铁</tspan>
+      <tspan x="12.763702" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">磁</tspan>
+      <tspan x="19.607513" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">轭</tspan>
+      <tspan x="26.451324" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="28.162277" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">/</tspan>
+      <tspan x="31.584183" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="33.295135" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">钨</tspan>
+      <tspan x="40.138947" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">屏</tspan>
+      <tspan x="46.982758" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">蔽</tspan>
+      <tspan x="53.826569" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">配</tspan>
+      <tspan x="60.67038" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">重</tspan>
+      <tspan x="67.514191" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="69.225143" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">/</tspan>
+      <tspan x="72.647049" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="74.358002" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">玻</tspan>
+      <tspan x="81.201813" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">纤</tspan>
+      <tspan x="88.045624" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">环</tspan>
+      <tspan x="94.889435" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">氧</tspan>
+      <tspan x="101.733246" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="103.444199" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">G</tspan>
+      <tspan x="108.720779" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">1</tspan>
+      <tspan x="111.930527" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">0</tspan>
+      <tspan x="115.140274" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827"> </tspan>
+      <tspan x="116.851227" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">绝</tspan>
+      <tspan x="123.695038" y="-0.625" style="font-size: 6.85px; font-family: 'Songti SC'; fill: #111827">缘</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- 冷质量 $m_e$，瞬时温度 $T_e$，等效比热容 $c_e(T_e)$ -->
+    <g style="fill: #163a5f" transform="translate(320.558148 153.772528)">
+     <text>
+      <tspan x="0" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">冷</tspan>
+      <tspan x="6.999969" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">质</tspan>
+      <tspan x="13.999939" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">量</tspan>
+      <tspan x="20.999908" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f"> </tspan>
+      <tspan x="30.294485" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">，</tspan>
+      <tspan x="37.294454" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">瞬</tspan>
+      <tspan x="44.294424" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">时</tspan>
+      <tspan x="51.294393" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">温</tspan>
+      <tspan x="58.294362" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">度</tspan>
+      <tspan x="65.294332" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f"> </tspan>
+      <tspan x="73.426906" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">，</tspan>
+      <tspan x="80.426875" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">等</tspan>
+      <tspan x="87.426844" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">效</tspan>
+      <tspan x="94.426814" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">比</tspan>
+      <tspan x="101.426783" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">热</tspan>
+      <tspan x="108.426753" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f">容</tspan>
+      <tspan x="115.426722" y="-0.484375" style="font-weight: 700; font-size: 7px; font-family: 'Songti SC'; fill: #163a5f"> </tspan>
+      <tspan x="22.749908" y="-0.484375" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'; fill: #163a5f">m</tspan>
+      <tspan x="67.044332" y="-0.484375" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'; fill: #163a5f">T</tspan>
+      <tspan x="117.176722" y="-0.484375" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'; fill: #163a5f">c</tspan>
+      <tspan x="125.106293" y="-0.484375" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'; fill: #163a5f">T</tspan>
+      <tspan x="27.803894" y="0.565625" style="font-style: italic; font-size: 4.9px; font-family: 'STIXGeneral'; fill: #163a5f">e</tspan>
+      <tspan x="70.936315" y="0.565625" style="font-style: italic; font-size: 4.9px; font-family: 'STIXGeneral'; fill: #163a5f">e</tspan>
+      <tspan x="120.284709" y="0.565625" style="font-style: italic; font-size: 4.9px; font-family: 'STIXGeneral'; fill: #163a5f">e</tspan>
+      <tspan x="128.998276" y="0.565625" style="font-style: italic; font-size: 4.9px; font-family: 'STIXGeneral'; fill: #163a5f">e</tspan>
+      <tspan x="122.775299" y="-0.484375" style="font-size: 7px; font-family: 'STIXGeneral'; fill: #163a5f">(</tspan>
+      <tspan x="131.488867" y="-0.484375" style="font-size: 7px; font-family: 'STIXGeneral'; fill: #163a5f">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <path d="M 265.470463 35.393008 
+L 298.005846 35.393008 
+" clip-path="url(#p0b2039ddf5)" style="fill: none; stroke: #d62728; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 298.005846 37.390184 
+Q 298.005846 54.729925 298.005846 70.349202 
+" style="fill: none; stroke: #d62728; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 300.505846 66.849202 
+L 298.005846 70.349202 
+L 295.505846 66.849202 
+z
+" style="fill: #d62728; stroke: #d62728; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 464.749682 158.369764 
+L 464.749682 183.163465 
+" clip-path="url(#p0b2039ddf5)" style="fill: none; stroke: #1d4ed8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 466.750378 183.163465 
+Q 485.086305 183.163465 501.701767 183.163465 
+" style="fill: none; stroke: #1d4ed8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 498.201767 180.663465 
+L 501.701767 183.163465 
+L 498.201767 185.663465 
+z
+" style="fill: #1d4ed8; stroke: #1d4ed8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0b2039ddf5">
+   <rect x="5.187402" y="4.648819" width="508.365354" height="223.143307"/>
+  </clipPath>
+ </defs>
+</svg>

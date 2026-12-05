@@ -1,0 +1,437 @@
+%---------------------------------------------------------------------------%
+%-                                                                         -%
+%-             第 2 章  热氦气复温热力学模型与无因子基准计算               -%
+%-                                                                         -%
+%---------------------------------------------------------------------------%
+\chapter{热氦气复温热力学模型与无因子基准计算}\label{chap:thermodynamic_model}
+
+第~\ref{chap:background}~章分析表明，超导磁体深冷运行、高真空多层绝热、工质与多材料冷质量紧耦合以及最大允许温差受限等特征，决定了其停机复温必须依托热力学守恒模型进行定量评估。对于采用温热氦气（GHe）强制吹扫复温的湿式或流道冷却超导磁体，完整的复温过程在热力学上可依次拆解为“残余液氦汽化”与“多材料冷质量干态升温”两个基本环节。本章首先仿照 Zong（2021）建立的低温设备冷却比液体需求量控制体热力学框架\cite{zong2021}，推导单相热气体复温超导磁体冷质量的比耗气量主公式，并揭示复温与冷却过程的核心物理差异；随后在不引入换热利用因子的基准假设下，基于真实低温氦物性库与典型超导磁体工程材料清单，依次完成阶段一（液氦汽化）与阶段二（冷质量复温）的无因子比消耗量计算、整机估算及跨出口温度、热氦入口初温与冷质初温的 Zong（2021）风格参数图谱分析，最后剖析常出口假设的第二定律边界与高温夹点发散效应，为后续引入显热利用因子与变出口温度精细积分奠定定量基准。
+
+%---------------------------------------------------------------------------%
+\section{纯气相复温过程的控制体热力学推导}\label{sec:derivation}
+%---------------------------------------------------------------------------%
+
+\subsection{物理图像、基本假设与符号约定}\label{subsec:physical_model}
+
+暂不考虑前期重力/压差排液、残余液氦蒸干及冷腔气体置换等预备环节，首先聚焦于\textbf{单相温热气体（工程上通常为常温或微加热氦气 GHe）吹扫超导磁体干冷质量的纯复温过程}。设超导磁体冷质量总质量为 $m_e$，由初始深冷工作温度 $T_c$（如常压饱和液氦温区 $4.2\text{--}4.5\ \mathrm{K}$）在定压条件下复温至目标终温 $T_{\mathrm{end}}$（通常取常温 $300\ \mathrm{K}$）。通入磁体冷却流道的温热气体进口温度记为 $T_{\mathrm{in}}$（为避免与 Zong（2021）冷却模型中设备室温初温 $T_a$ 混淆\cite{zong2021}，本文统一采用 $T_{\mathrm{in}}$ 表征供气进口温度），经气--固对流换热后离开冷质量的瞬时出口温度记为 $T_O$。
+
+一阶控制体推导采用以下基本假设：（1）复温气体全程处于单相定压气态，不发生凝结或相变，即相变潜热项 $\lambda = 0$；（2）将冷质量在任一瞬时以特征温度 $T_e$ 近似表征（准集总热容模型），其物性随 $T_e$ 连续变化；（3）暂忽略低温恒温器外部寄生漏热（绝热边界假设），因外部漏热在复温方向上起辅助加热作用，绝热假设所求得的耗气量在工程设计上偏安全保守。在任一瞬时，热流体降温放热、冷固体升温吸热，依据热力学第二定律，离开控制体的气体温度不可能低于当前冷质量温度，故各特征温度满足式~\eqref{eq:temp_order}~所示单调约束：
+\begin{equation}\label{eq:temp_order}
+    T_c \le T_e \le T_O < T_{\mathrm{in}}, \qquad T_{\mathrm{end}} < T_{\mathrm{in}}
+\end{equation}
+
+\subsection{基于 Zong (2021) 框架的比耗气量推导}\label{subsec:zong_derivation}
+
+完全沿用 Zong（2021）中式~(1)--(8) 的微元控制体热力学第一定律推导路径\cite{zong2021}，单相热气体复温超导磁体的比耗气量公式可分以下四步建立：
+
+\textbf{（1）微元温热气体的放热量（对应 Zong 式~1）}：与低温液体冷却不同，复温气体全程为单相气态，无相变潜热贡献（$\lambda = 0$）。微元质量 $\mathrm{d}m_f$ 的温热气体在定压下从进口温度 $T_{\mathrm{in}}$ 冷却至瞬时出口温度 $T_O$，释放的显热为：
+\begin{equation}\label{eq:dq_fluid}
+    \delta Q_f = \mathrm{d}m_f \int_{T_O}^{T_{\mathrm{in}}} c_{pf}\,\mathrm{d}T_f = \mathrm{d}m_f \left[h_G(T_{\mathrm{in}}) - h_G(T_O)\right]
+\end{equation}
+式中，$c_{pf}$ 为复温气体在对应压力下的定压比热容，$\mathrm{J/(kg\cdot K)}$；$h_G(T)$ 为气体在温度 $T$ 下的比焓，$\mathrm{J/kg}$。
+
+\textbf{（2）多材料复合冷质量的微元吸热量（对应 Zong 式~2）}：磁体冷质量由温度 $T_e$ 升温至 $T_e + \mathrm{d}T_e$（$\mathrm{d}T_e > 0$）所吸收的热量（即冷质量焓增）为：
+\begin{equation}\label{eq:dq_equip}
+    \delta H_e = \delta Q_e = m_e c_e(T_e)\,\mathrm{d}T_e
+\end{equation}
+如~\ref{subsec:coldmass_thermal_stress}~节所述，实际超导磁体冷质量是由超导绕组与高纯铜稳定体、奥氏体不锈钢氦容器、导磁铁轭、钨质辐射屏蔽件及 G10 绝缘件等多种材料构成的复合结构体\cite{sanfilippo2024,ohuchi2022}。设冷质量中第 $k$ 种组成材料的质量为 $m_{e,k}$、质量分数为 $w_k = m_{e,k}/m_e$（满足总质量 $m_e = \sum_k m_{e,k}$），则复合冷质量的等效比热容 $c_e(T_e)$ 按质量分数线性加权合成：
+\begin{equation}\label{eq:ce_composite}
+    c_e(T_e) = \frac{1}{m_e}\sum_{k} m_{e,k}\, c_{e,k}(T_e) = \sum_{k} w_k\, c_{e,k}(T_e)
+\end{equation}
+
+\textbf{（3）微元能量平衡与积分通式（对应 Zong 式~3--5）}：在绝热控制体假设下，由热力学第一定律 $\delta Q_e = \delta Q_f$ 可得瞬时微元能量平衡方程：
+\begin{equation}\label{eq:energy_balance}
+    m_e c_e(T_e)\,\mathrm{d}T_e = \mathrm{d}m_f \left[h_G(T_{\mathrm{in}}) - h_G(T_O)\right]
+\end{equation}
+解出复温微元温升 $\mathrm{d}T_e$ 所需的气体质量 $\mathrm{d}m_f$，并将磁体温度从初温 $T_c$ 积分至目标终温 $T_{\mathrm{end}}$，即得无因子形式的复温总耗气量积分通式：
+\begin{equation}\label{eq:mf_general}
+    m_f = m_e \int_{T_c}^{T_{\mathrm{end}}} \frac{c_e(T_e)}{\displaystyle\int_{T_O}^{T_{\mathrm{in}}} c_{pf}\,\mathrm{d}T_f}\,\mathrm{d}T_e = m_e \int_{T_c}^{T_{\mathrm{end}}} \frac{c_e(T_e)}{h_G(T_{\mathrm{in}}) - h_G(T_O)}\,\mathrm{d}T_e
+\end{equation}
+
+\textbf{（4）引入气体显热利用系数与主公式（对应 Zong 式~6--8）}：当冷质量处于瞬时温度 $T_e$ 时，热力学理想换热极限对应气体充分冷却至与磁体等温后排出（$T_O = T_e$），此时单位质量气体释放出当前温度下理论最大可用显热 $h_G(T_{\mathrm{in}}) - h_G(T_e)$。完全仿照 Zong（2021）式~(6)\cite{zong2021}，定义无量纲\textbf{气体显热利用系数} $\alpha$（在两阶段液相蒸干耦合文献中亦常记作 $\beta$ 以区分相变段换热效率）：
+\begin{equation}\label{eq:alpha_def}
+    \alpha \equiv \frac{\displaystyle\int_{T_O}^{T_{\mathrm{in}}} c_{pf}\,\mathrm{d}T_f}{\displaystyle\int_{T_e}^{T_{\mathrm{in}}} c_{pf}\,\mathrm{d}T_f} = \frac{h_G(T_{\mathrm{in}}) - h_G(T_O)}{h_G(T_{\mathrm{in}}) - h_G(T_e)} \in (0,\, 1]
+\end{equation}
+式~\eqref{eq:alpha_def}~中，$\alpha = 1$（即 $T_O = T_e$）表示气--固换热完全充分，对应理论最小耗气量 $\sigma_{\min}$；而当 $\alpha \to 0^+$（即 $T_O \to T_{\mathrm{in}}$）时，温热气体未与冷质量有效换热即发生旁通排出，所需耗气量趋于无穷大。将 $h_G(T_{\mathrm{in}}) - h_G(T_O) = \alpha\left[h_G(T_{\mathrm{in}}) - h_G(T_e)\right]$ 代入式~\eqref{eq:mf_general}，并定义复温单位质量冷质量（$1\ \mathrm{kg}$）所需的复温气体质量为\textbf{比耗气量} $\sigma \equiv m_f / m_e$（单位：$\mathrm{kg/kg}$），即得复温比耗气量主公式：
+\begin{equation}\label{eq:sigma_master}
+    \sigma \equiv \frac{m_f}{m_e} = \int_{T_c}^{T_{\mathrm{end}}} \frac{c_e(T_e)}{\alpha \left[h_G(T_{\mathrm{in}}) - h_G(T_e)\right]}\,\mathrm{d}T_e
+\end{equation}
+若进一步仿照 Zong（2021）将 $\alpha$ 取为全过程等效常数\cite{zong2021}，因纯气相复温分母中不含潜热项（$\lambda = 0$），$\alpha$ 可直接移至积分号外，化简为简洁的反比关系：
+\begin{equation}\label{eq:sigma_const_alpha}
+    \sigma(\alpha) = \frac{1}{\alpha}\int_{T_c}^{T_{\mathrm{end}}} \frac{c_e(T_e)}{h_G(T_{\mathrm{in}}) - h_G(T_e)}\,\mathrm{d}T_e = \frac{\sigma_{\min}}{\alpha}
+\end{equation}
+
+需要指出，对于氦气这类单原子气体，在中高温区定压比热容近似恒定（$c_{pf} \approx 5\,193\ \mathrm{J/(kg\cdot K)}$），式~\eqref{eq:sigma_const_alpha}~分母在远离饱和点区域可近似写为 $c_{pf}(T_{\mathrm{in}} - T_e)$；然而由于固体冷质量比热容 $c_e(T_e)$ 在 $4.2\text{--}300\ \mathrm{K}$ 温区内跨越约 4 个数量级\cite{bradley2013}，被积函数仍必须依托真实低温物性进行高精度数值积分，而不能采用常物性粗略估算。
+
+\subsection{复温模型与冷却模型的三项核心物理差异}\label{subsec:diff_vs_cooldown}
+
+尽管式~\eqref{eq:sigma_master}~与 Zong（2021）的低温液体冷却比需求量公式在数学结构上互为对偶，但面向超导磁体热氦复温工程场景，两者存在三项决定性的物理差异：
+
+（1）\textbf{无汽化潜热兜底导致耗气上界发散}：在 Zong（2021）液氦冷却模型中，积分分母为 $\lambda + \alpha\left[h_G(T_e) - h_G(T_s)\right]$\cite{zong2021}，即便气体显热完全未被利用（$\alpha = 0$），仍有液氦汽化潜热 $\lambda$ 承担冷却吸热，故最大比耗液量 $\sigma_{\max}$ 保持有限值。而在纯气相复温中 $\lambda = 0$，由式~\eqref{eq:sigma_const_alpha}~可见 $\sigma$ 与 $\alpha$ 严格成反比，$\alpha \to 0^+$ 时耗气量无上界发散，这要求磁体复温流道必须防止热气短路旁通。
+
+（2）\textbf{目标终温 $300\ \mathrm{K}$ 处的供气温度硬性约束}：纯绝热吹扫复温至 $T_{\mathrm{end}} = 300\ \mathrm{K}$ 严格要求供气温度满足 $T_{\mathrm{in}} > 300\ \mathrm{K}$。若直接通入常温气体（$T_{\mathrm{in}} = 300\ \mathrm{K}$），则在积分上限 $T_e \to 300\ \mathrm{K}$ 处分母 $h_G(T_{\mathrm{in}}) - h_G(T_e) \to 0$，同时冷质量比热容 $c_e(300\ \mathrm{K})$ 恰好处于全温区最大值，导致式~\eqref{eq:sigma_const_alpha}~发生对数发散。工程实践中须将进气加热至 $310\text{--}330\ \mathrm{K}$，或在吹扫至 $290\text{--}295\ \mathrm{K}$ 后依托环境漏热或内置电加热器完成末段收尾。
+
+（3）\textbf{超导磁体最大允许温差 $\Delta T_{\max}$ 约束的无缝嵌入}：如~\ref{subsec:coldmass_thermal_stress}~节所述，为抑制多材料热膨胀失配诱发的热应力开裂与磁中心偏移，大型超导磁体复温规程通常严格限制磁体内部及气--固进出口最大温差（如 LHC 规定 $\Delta T_{\max} \le 75\ \mathrm{K}$\cite{lebrun1998}），不允许在磁体处于 $4.5\ \mathrm{K}$ 深冷态时直接通入 $300\ \mathrm{K}$ 以上热氦气。在此工况下，供气进口温度需随冷质量升温实行受控斜坡爬升：
+\begin{equation}\label{eq:tin_ramp}
+    T_{\mathrm{in}}(T_e) = \min\!\left(T_e + \Delta T_{\max},\, T_{\mathrm{in,\max}}\right)
+\end{equation}
+只需将式~\eqref{eq:sigma_master}~分母中的常值 $T_{\mathrm{in}}$ 替换为分段函数 $T_{\mathrm{in}}(T_e)$，同一控制体积分框架即可直接覆盖受控温差限制下的工程复温过程。
+
+%---------------------------------------------------------------------------%
+\section{无因子基准两阶段计算边界与物性基础}\label{sec:baseline_setup}
+%---------------------------------------------------------------------------%
+
+为建立清晰的定量物理标尺，在尚未引入经验或机理型换热利用因子 $\alpha$ 之前，本节直接从无因子积分通式~\eqref{eq:mf_general}~出发，构建“\textbf{先汽化残余液氦、再复温超导磁体冷质量}”的两阶段常压热氦气复温计算基准（进气温度 $T_{\mathrm{in}} = 300\ \mathrm{K}$，系统压力 $p = 101\,325\ \mathrm{Pa}$）。通过设定最低气态出口下限及若干代表性恒定出口温度（$T_O = 4.224\ \mathrm{K}$、$50\ \mathrm{K}$、$200\ \mathrm{K}$），类比 Zong（2021）表~2 的研究范式\cite{zong2021}，系统计算单一低温材料与复合超导磁体的比消耗量基准。
+
+\subsection{无因子两阶段计算公式}\label{subsec:two_stage_eqs}
+
+\textbf{阶段一（残余液氦汽化）}：假设磁体氦容器内残留的饱和液氦在常压饱和温度 $T_s$ 下定压吸热完全汽化为饱和氦蒸气，入口热氦气由 $T_{\mathrm{in}}$ 降温至出口温度 $T_O$ 排出，则汽化单位质量液氦所需的热氦气比消耗量 $\Upsilon$ 定义为：
+\begin{equation}\label{eq:stage1_upsilon}
+    \Upsilon = \frac{m_{\mathrm{GHe},1}}{m_{\mathrm{LHe}}} = \frac{\lambda}{h_G(T_{\mathrm{in}}) - h_G(T_O)}
+\end{equation}
+式中，$m_{\mathrm{GHe},1}$ 为阶段一消耗的热氦气质量，$\mathrm{kg}$；$m_{\mathrm{LHe}}$ 为待汽化的残余液氦质量，$\mathrm{kg}$；$\lambda$ 为对应压力下液氦的汽化潜热，$\mathrm{kJ/kg}$。显然，当排出口温度取常压气态理论下限 $T_O = T_s$ 时，分母可用焓差达到最大，对应液氦汽化所需的理论最小热氦气消耗量 $\Upsilon_{\min}$。
+
+\textbf{阶段二（干态磁体冷质量复温）}：待液氦完全蒸干后，冷质量由 $T_c = T_s$ 升温至 $T_{\mathrm{end}} = 300\ \mathrm{K}$。沿用无因子通式~\eqref{eq:mf_general}，当给定恒定代表性出口温度 $T_O$ 时，分母 $h_G(T_{\mathrm{in}}) - h_G(T_O)$ 与磁体瞬时温度 $T_e$ 无关，可直接提至积分号外：
+\begin{equation}\label{eq:stage2_sigma}
+    \sigma(T_O) = \frac{m_{\mathrm{GHe},2}}{m_e} = \int_{T_c}^{T_{\mathrm{end}}} \frac{c_e(T_e)}{h_G(T_{\mathrm{in}}) - h_G(T_O)}\,\mathrm{d}T_e = \frac{\Delta h_e(T_c \to T_{\mathrm{end}})}{h_G(T_{\mathrm{in}}) - h_G(T_O)}
+\end{equation}
+式中，$m_{\mathrm{GHe},2}$ 为阶段二消耗的热氦气质量，$\mathrm{kg}$；$\Delta h_e(T_c \to T_{\mathrm{end}}) = \int_{T_c}^{T_{\mathrm{end}}} c_e(T_e)\,\mathrm{d}T_e$ 为单位质量复合冷质量在复温温区内的总比焓变，$\mathrm{kJ/kg}$。
+
+\subsection{氦工质与低温固体物性数据基准}\label{subsec:property_basis}
+
+\textbf{（1）常压氦流体物性基准}：在标准大气压 $p = 101\,325\ \mathrm{Pa}$ 下，氦的饱和物理性质取自本项目低温流体物性引擎（源自标准氦物性基准表）：饱和沸点 $T_s = 4.2238\ \mathrm{K}$，饱和液相密度 $\rho_l = 124.6693\ \mathrm{kg/m^3}$，饱和气相密度 $\rho_v = 16.9026\ \mathrm{kg/m^3}$，汽化潜热 $\lambda = 20.5644\ \mathrm{kJ/kg}$。为便于工程用气规模换算，标准状况（$273.15\ \mathrm{K}$、$101\,325\ \mathrm{Pa}$）下的氦气密度统一取 $\rho_{\mathrm{STP}} = 0.1785\ \mathrm{kg/Nm^3}$。
+
+需要特别说明工程中常提及的“$4.2\ \mathrm{K}$ 出口下限”：在 $101\,325\ \mathrm{Pa}$ 标准大气压下，氦气的凝结/饱和温度精确为 $T_s = 4.2238\ \mathrm{K}$，单相气态排出口在热力学上最低只能达到 $T_O = T_s = 4.2238\ \mathrm{K}$（即文中简记的 $4.2\ \mathrm{K}$ 饱和排出口，这与 Zong（2021）表~1 列出 $T_s = 4.23\ \mathrm{K}$ 而表~2 简记为 $4.2\ \mathrm{K}$ 的做法完全一致\cite{zong2021}）。表~\ref{tab:he_gas_props}~给出了 $300\ \mathrm{K}$ 进气热氦气在不同设定出口温度 $T_O$ 下的可用比焓差 $\Delta h_G(T_{\mathrm{in}} \to T_O) = h_G(300\ \mathrm{K}) - h_G(T_O)$ 及出口物性参数。
+
+\begin{table}[!htbp]
+    \centering
+    \begin{threeparttable}
+        \caption{常压（$101\,325\ \mathrm{Pa}$）$300\ \mathrm{K}$ 进气热氦气在不同设定出口温度下的可用比焓差与物性参数}
+        \label{tab:he_gas_props}
+        \footnotesize
+        \setlength{\tabcolsep}{3.5pt}
+        \renewcommand{\arraystretch}{1.22}
+        \begin{tabularx}{\textwidth}{C{3.1cm} Z Z Z Z}
+            \toprule
+            \makecell{设定出口温度 $T_O$\\($\mathrm{K}$)} & \makecell{可用比焓差 $\Delta h_G$\\($\mathrm{kJ/kg}$)} & \makecell{出口比热 $c_{pf}(T_O)$\\$\mathrm{[J/(kg\cdot K)]}$} & \makecell{出口密度 $\rho(T_O)$\\($\mathrm{kg/m^3}$)} & \makecell{相对耗气倍率\\$\Delta h_{G,\max}/\Delta h_G$} \\
+            \midrule
+            \textbf{4.2238（$T_s$ 下限）} & \textbf{1\,543.2575} & 9\,556.51 & 16.9026 & \textbf{1.0000$\times$} \\
+            \textbf{50.0} & \textbf{1\,298.9975} & 5\,201.05 & 0.9753 & \textbf{1.1880$\times$} \\
+            100.0 & 1\,039.0975 & 5\,195.00 & 0.4872 & 1.4852$\times$ \\
+            \textbf{200.0} & \textbf{519.9923} & 5\,193.00 & 0.2438 & \textbf{2.9678$\times$} \\
+            290.0 & 51.9975 & 5\,193.00 & 0.1683 & 29.6795$\times$ \\
+            295.0 & 25.9975 & 5\,193.00 & 0.1654 & 59.3618$\times$ \\
+            \bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item 注：表中加粗行对应本章重点考察的最低理论下限（$T_O = 4.2238\ \mathrm{K}$）及典型对照出口温度（$50\ \mathrm{K}$、$200\ \mathrm{K}$）；出口温度由 $4.2238\ \mathrm{K}$ 升至 $50\ \mathrm{K}$ 与 $200\ \mathrm{K}$ 时，无因子基准耗气量分别放大至下限值的 $1.1880$ 倍和 $2.9678$ 倍。
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+
+\textbf{（2）低温固体比热容数据源与数值积分精度校核}：超导磁体常用结构与导体材料的低温比热容 $c_p(T)$ 涵盖两类权威来源：无氧铜（OFHC~Cu）、奥氏体不锈钢（SS~304、SS~316）、铝合金 6061-T6 及玻璃纤维环氧复合材料 G10 取自 NIST 低温材料物性拟合关联式\cite{bradley2013}；导磁铁轭所用 $\alpha$-铁（$\alpha\text{-Fe}$）、屏蔽配重所用钨（W）及超导芯材基体铌（Nb）取自美国国家标准局 NBS Monograph~21 文献汇编表\cite{corruccini1960}。针对 NBS 离散物性表，采用保单调三次埃尔米特插值（PCHIP）重构连续比热容函数，并以四点复化高斯--勒让德求积法计算各温段焓变。数值校核表明，$4\text{--}300\ \mathrm{K}$ 积分总焓变与 NBS 原表值偏差极小：$\alpha$-铁为 $81.1498\ \mathrm{kJ/kg}$（原表 $81.0993\ \mathrm{kJ/kg}$，相对偏差 $+0.062\%$），钨为 $27.9145\ \mathrm{kJ/kg}$（原表 $27.9999\ \mathrm{kJ/kg}$，偏差 $-0.305\%$），铌为 $59.3002\ \mathrm{kJ/kg}$（原表 $59.1993\ \mathrm{kJ/kg}$，偏差 $+0.170\%$），满足工程热力计算高精度要求。
+
+%---------------------------------------------------------------------------%
+\section{阶段一：残余液氦汽化的最小热氦气消耗量计算}\label{sec:stage1_lhe}
+%---------------------------------------------------------------------------%
+
+对于湿式浴冷或流道内残留液氦的超导磁体，进入冷质量主体升温前须先将容器内残余液氦完全汽化。将常压液氦汽化潜热 $\lambda = 20.5644\ \mathrm{kJ/kg}$ 以及 $300\ \mathrm{K}$ 进气热氦气冷却至最低气态出口温度 $T_O = T_s = 4.2238\ \mathrm{K}$ 时的最大可用显热 $\Delta h_G = 1\,543.2575\ \mathrm{kJ/kg}$ 代入式~\eqref{eq:stage1_upsilon}，即可求得阶段一的理论最小热氦气比消耗量：
+\begin{equation}\label{eq:upsilon_min_val}
+    \Upsilon_{\min} = \frac{20.5644}{1\,543.2575} = 0.013325\ \mathrm{kg\ GHe / kg\ LHe}
+\end{equation}
+
+按标况密度 $\rho_{\mathrm{STP}} = 0.1785\ \mathrm{kg/Nm^3}$ 与常压液氦密度 $\rho_l = 124.6693\ \mathrm{kg/m^3}$ 换算至质量、液氦容积及典型工程库存尺度，汇总结果见表~\ref{tab:stage1_lhe}。
+
+\begin{table}[!htbp]
+    \centering
+    \caption{阶段一常压残余液氦汽化的最小热氦气消耗量（$T_{\mathrm{in}} = 300\ \mathrm{K}$，$T_O = T_s = 4.2238\ \mathrm{K}$）}
+    \label{tab:stage1_lhe}
+    \footnotesize
+    \setlength{\tabcolsep}{3.5pt}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabularx}{\textwidth}{L{2.8cm} C{2.55cm} C{3.2cm} W}
+        \toprule
+        计价基准 & \makecell{最小热氦气\\质量消耗} & \makecell{折合标况体积\\($\rho_{\mathrm{STP}}=0.1785\ \mathrm{kg/Nm^3}$)} & 对比与工程参考说明 \\
+        \midrule
+        \textbf{每 $1\ \mathrm{kg}$ 液氦} & \makecell{\textbf{0.013325 kg}\\($13.325\ \mathrm{g}$)} & \textbf{0.07465 Nm$^3$} & 按 Zong（2021）表~1 原数\cite{zong2021}（$20.8/1\,542.7$）为 $0.013483\ \mathrm{kg/kg}$，差值 $1.17\%$ \\
+        \textbf{每 $1\ \mathrm{L}$ 液氦}（$0.12467\ \mathrm{kg}$） & \makecell{\textbf{0.001661 kg}\\($1.6613\ \mathrm{g}$)} & \textbf{0.009307 Nm$^3$} & 单升液氦汽化所需 $300\ \mathrm{K}$ 气氦不足 $10\ \mathrm{NL}$ \\
+        每 $500\ \mathrm{L}$ 液氦（$62.33\ \mathrm{kg}$） & $0.8306\ \mathrm{kg}$ & $4.653\ \mathrm{Nm^3}$ & 中型超导磁体残液量级，汽化耗气量极小 \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+进一步考察工作压力与操作边界条件对阶段一耗气量的影响：若液氦容器在微正压下实施吹扫汽化（例如 SuperKEKB QCS 地面试验实测运行压力约 $0.13\text{--}0.14\ \mathrm{MPa}$、对应 $T_s \approx 4.5\ \mathrm{K}$、$\lambda \approx 18.6\ \mathrm{kJ/kg}$\cite{zong2023}），由于汽化潜热随压力升高略有下降，$\Upsilon_{\min}$ 进一步降至约 $0.01207\ \mathrm{kg\ GHe/kg\ LHe}$。由此可得出一项重要的热力学结论：\textbf{因为常温至 $4.2\ \mathrm{K}$ 气氦的可用显热（$1\,543.3\ \mathrm{kJ/kg}$）高达液氦汽化潜热（$20.56\ \mathrm{kJ/kg}$）的约 $75$ 倍，仅从热平衡角度看，汽化残余液氦所需的热氦气质量微乎其微，仅占液氦自身质量的约 $1.33\%$}。
+
+图~\ref{fig:stage1_lhe_vap}~系统绘制了阶段一残余液氦汽化比消耗量 $\Upsilon$ 随关键运行参数的变化规律。由图~\ref{fig:stage1_lhe_vap}（a）可见，在 $T_{\mathrm{in}} = 300\ \mathrm{K}$ 基准进气条件下，当出口温度 $T_O$ 由饱和下限 $4.224\ \mathrm{K}$ 逐步升至 $50\ \mathrm{K}$、$100\ \mathrm{K}$、$200\ \mathrm{K}$ 和 $250\ \mathrm{K}$ 时，$\Upsilon$ 依次从 $0.01333$ 增至 $0.01583$、$0.01979$、$0.03955$ 和 $0.07909\ \mathrm{kg\ GHe/kg\ LHe}$，并在 $T_O \to T_{\mathrm{in}}$ 处发生剧烈发散；提高进气温度（如 $320\ \mathrm{K}$、$350\ \mathrm{K}$）则将发散渐近线右移并整体压低相同 $T_O$ 下的消耗量。针对运行前处于过冷液氦状态（$2.2\ \mathrm{K} \le T_c \le T_s$）的浴冷磁体，过冷液氦需先吸收显热亏损 $\Delta h_{\mathrm{sub}}(T_c) = h_L(T_s) - h_L(T_c)$ 升温至饱和点再行汽化，即 $\Upsilon(T_c) = [\lambda + \Delta h_{\mathrm{sub}}(T_c)] / [h_G(T_{\mathrm{in}}) - h_G(T_O)]$。图~\ref{fig:stage1_lhe_vap}（b）表明，当液氦初始温度由饱和点 $4.2238\ \mathrm{K}$ 降至 $2.2\ \mathrm{K}$ 时，$\Delta h_{\mathrm{sub}}(2.2\ \mathrm{K}) = 6.5786\ \mathrm{kJ/kg}$，使总汽化吸热由 $20.5644\ \mathrm{kJ/kg}$ 增至 $27.1430\ \mathrm{kJ/kg}$（相对增加 $31.99\%$）；在 $T_{\mathrm{in}} = 300\ \mathrm{K}$ 下，$T_O = 4.224\ \mathrm{K}$ 时的 $\Upsilon$ 由 $0.01333$ 升至 $0.01759\ \mathrm{kg\ GHe/kg\ LHe}$，$T_O = 250\ \mathrm{K}$ 时则由 $0.07909$ 升至 $0.10440\ \mathrm{kg\ GHe/kg\ LHe}$。
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth]{fig1_stage1_lhe_vaporization.pdf}
+    \caption{阶段一液氦汽化比气体氦消耗量 $\Upsilon$ 随出口温度 $T_O$（a）及过冷液氦初始温度 $T_c$（b）的变化规律}
+    \label{fig:stage1_lhe_vap}
+\end{figure}
+
+%---------------------------------------------------------------------------%
+\section{典型超导磁体材料组成与复合比热容构建}\label{sec:magnet_ce}
+%---------------------------------------------------------------------------%
+
+\subsection{三类代表性超导磁体冷质量清单}\label{subsec:magnet_inventory}
+
+不同类型超导磁体的结构组成差异显著，直接决定其复合等效比热容 $c_e(T_e)$ 与总蓄冷焓变 $\Delta h_e$。结合已公开发表的超导磁体工程设计及运行文献，本文选取三类具有明确质量清单的代表性超导磁体冷质量作为计算对象（并以与 Zong（2021）同研究团队的 SuperKEKB QCS-L 超导磁体恒温器作为主基准）：
+
+（1）\textbf{主基准：SuperKEKB 终端聚焦超导磁体 QCS-L 液氦容器冷质量}\cite{zong2023,ohuchi2022}。文献~\citepns{zong2023}~表~3 详细给出了 QCS-L 前、后两段液氦容器的分材料质量清单，打印总冷质量为 $1\,734.48\ \mathrm{kg}$（五类组成材料分项加和为 $1\,734.49\ \mathrm{kg}$，其中前液氦容器 $1\,460.99\ \mathrm{kg}$、后液氦容器 $273.50\ \mathrm{kg}$；注：文献~\citepns{ohuchi2022}~给出的 $1\,522\ \mathrm{kg}$ 为不含部分附加配重/后容器结构口径）。其材料构成为：$\alpha$-铁 $608.19\ \mathrm{kg}$（$35.06\%$）、奥氏体不锈钢 $573.01\ \mathrm{kg}$（$33.04\%$，下文同步校核 SS~304 与 SS~316 牌号差异）、钨质辐射屏蔽/配重 $495.03\ \mathrm{kg}$（$28.54\%$）、无氧铜 $56.23\ \mathrm{kg}$（$3.24\%$）及 G10 绝缘件 $2.03\ \mathrm{kg}$（$0.12\%$）。为验证五材料复合比热模型的工程可靠性，将其在 $4.2\text{--}20\ \mathrm{K}$ 温区积分校核：算得前容器焓变为 $67.73\ \mathrm{kJ}$、后容器焓变为 $20.75\ \mathrm{kJ}$，与文献~\citepns{zong2023}~图~16 实测与计算曲线中前容器约 $60\text{--}70\ \mathrm{kJ}$ 的量级高度吻合。
+
+（2）\textbf{高铜比绕组磁体对照：MSU 500 MeV 超导回旋加速器主线圈冷质量}\cite{mallory1979}。密歇根州立大学（MSU）500~MeV 超导回旋加速器低温运行文献明确披露其主线圈冷质量为 $9\,747\ \mathrm{lbs}$ 铜与 $4\,171\ \mathrm{lbs}$ 不锈钢，合计 $6\,313.10\ \mathrm{kg}$，即质量分数为 $70.03\%$ OFHC~Cu + $29.97\%$ SS~304，典型代表了高铜稳定体占比的超导线圈类对象。
+
+（3）\textbf{铁轭主导大型磁体参考算例（$80\%$ Fe + $12\%$ Cu + $8\%$ SS~304）}\cite{green2022,hasan2022}。参考 ALS Superbend 磁体（冷质量 $1\,680\ \mathrm{kg}$，铁占比约 $80\%$\cite{green2022}）以及美国稀有同位素束流装置 FRIB 的冷铁四极三联体 CIQT（冷质量约 $22.5\ \mathrm{t}$、标称液氦容积约 $2\,000\ \mathrm{L}$\cite{hasan2022}），构建 $80\%\ \alpha\text{-Fe} + 12\%\ \mathrm{Cu} + 8\%\ \mathrm{SS\ 304}$ 的典型铁轭主导比例模型。模型交叉校核显示，该比例在 $100\text{--}300\ \mathrm{K}$ 温区的比焓变为 $73.721\ \mathrm{kJ/kg}$，折合 $22.5\ \mathrm{t}$ 冷质量约 $1\,658.7\ \mathrm{MJ}$，与 Hasan 等（2022）报告含附加冷态结构件在内的 $1\,871\ \mathrm{MJ}$ 处于同一工程量级\cite{hasan2022}。三类超导磁体（含 QCS-L 前/后容器分项）的冷质量材料构成汇总于表~\ref{tab:scm_materials}。
+
+\begin{table}[!htbp]
+    \centering
+    \begin{threeparttable}
+        \caption{三类代表性超导磁体冷质量材料组成与质量分数汇总}
+        \label{tab:scm_materials}
+        \footnotesize
+        \setlength{\tabcolsep}{2.5pt}
+        \renewcommand{\arraystretch}{1.22}
+        \begin{tabularx}{\textwidth}{L{2.95cm} Z Z Z Z Z Z}
+            \toprule
+            超导磁体对象 & \makecell{总冷质量\\($\mathrm{kg}$)} & \makecell{$\alpha$-铁 Fe\\($\mathrm{kg}$ / \%)} & \makecell{不锈钢 SS\\($\mathrm{kg}$ / \%)} & \makecell{钨 W\\($\mathrm{kg}$ / \%)} & \makecell{无氧铜 Cu\\($\mathrm{kg}$ / \%)} & \makecell{G10 绝缘\\($\mathrm{kg}$ / \%)} \\
+            \midrule
+            \textbf{QCS-L 总体}\cite{zong2023} & \textbf{1\,734.49} & \makecell{608.19\\(35.06\%)} & \makecell{573.01\\(33.04\%)} & \makecell{495.03\\(28.54\%)} & \makecell{56.23\\(3.24\%)} & \makecell{2.03\\(0.12\%)} \\
+            \quad$\llcorner$ QCS-L 前容器 & 1\,460.99 & \makecell{490.53\\(33.58\%)} & \makecell{418.94\\(28.68\%)} & \makecell{495.03\\(33.88\%)} & \makecell{55.27\\(3.78\%)} & \makecell{1.22\\(0.08\%)} \\
+            \quad$\llcorner$ QCS-L 后容器 & 273.50 & \makecell{117.66\\(43.02\%)} & \makecell{154.07\\(56.33\%)} & \makecell{0\\(0\%)} & \makecell{0.96\\(0.35\%)} & \makecell{0.81\\(0.30\%)} \\
+            \makecell[l]{\textbf{MSU 500 MeV}\\\textbf{线圈}\cite{mallory1979}} & \textbf{6\,313.10} & \makecell{0\\(0\%)} & \makecell{1\,891.93\\(29.97\%)} & \makecell{0\\(0\%)} & \makecell{4\,421.17\\(70.03\%)} & \makecell{0\\(0\%)} \\
+            \textbf{铁轭主导参考}\cite{green2022,hasan2022} & \makecell{\textbf{22\,500.0}\\(FRIB 尺度)} & \makecell{18\,000.0\\(80.00\%)} & \makecell{1\,800.0\\(8.00\%)} & \makecell{0\\(0\%)} & \makecell{2\,700.0\\(12.00\%)} & \makecell{0\\(0\%)} \\
+            \bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item 注：QCS-L 总体质量由文献~\citepns{zong2023}~表~3 五类材料分项直接相加得 $1\,734.49\ \mathrm{kg}$（原表打印总重为 $1\,734.48\ \mathrm{kg}$，尾数舍入差 $0.01\ \mathrm{kg}$）；MSU 线圈由原始英制质量 $9\,747\ \mathrm{lbs}$ Cu + $4\,171\ \mathrm{lbs}$ SS 按 $1\ \mathrm{lb} = 0.45359237\ \mathrm{kg}$ 换算。
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+
+\subsection{复合等效比热容与分段蓄冷特性}\label{subsec:composite_ce}
+
+将表~\ref{tab:scm_materials}~所列各组分质量分数代入式~\eqref{eq:ce_composite}，计算得到三类代表性超导磁体（其中 QCS-L 分别按 SS~304 与 SS~316 校核）在 $4.224\text{--}300\ \mathrm{K}$ 典型温度节点上的复合等效比热容 $c_e(T_e)$、总比焓变 $\Delta h_e(T_s \to 300\ \mathrm{K})$、温区平均比热容 $\bar{c}_e$ 及各温度区段蓄冷焓占比，结果列于表~\ref{tab:composite_ce}，连续变化趋势及分温段累计分布示于图~\ref{fig:ce_enthalpy}。
+
+\begin{table}[!htbp]
+    \centering
+    \begin{threeparttable}
+        \caption{典型超导磁体冷质量复合比热容 $c_e(T_e)$、总比焓变与分温段焓占比}
+        \label{tab:composite_ce}
+        \footnotesize
+        \setlength{\tabcolsep}{3.5pt}
+        \renewcommand{\arraystretch}{1.18}
+        \begin{tabularx}{\textwidth}{L{3.15cm} Z Z Z Z}
+            \toprule
+            温度 $T_e$ / 指标 & \makecell{QCS-L (SS 304)\\$\mathrm{[J/(kg\cdot K)]}$} & \makecell{QCS-L (SS 316)\\$\mathrm{[J/(kg\cdot K)]}$} & \makecell{MSU 线圈\\$\mathrm{[J/(kg\cdot K)]}$} & \makecell{铁轭主导参考\\$\mathrm{[J/(kg\cdot K)]}$} \\
+            \midrule
+            $4.224\ \mathrm{K}$ & 0.844 & 0.844 & 0.697 & 0.504 \\
+            $10\ \mathrm{K}$ & 2.290 & 2.266 & 2.181 & 1.517 \\
+            $20\ \mathrm{K}$ & 6.86 & 6.91 & 9.29 & 5.58 \\
+            $40\ \mathrm{K}$ & 36.82 & 36.44 & 58.10 & 34.84 \\
+            $50\ \mathrm{K}$ & 63.67 & 65.22 & 96.10 & 63.21 \\
+            $77\ \mathrm{K}$ & 144.26 & 144.31 & 198.49 & 155.23 \\
+            $100\ \mathrm{K}$ & 200.75 & 199.93 & 261.37 & 225.48 \\
+            $150\ \mathrm{K}$ & 276.75 & 278.27 & 335.49 & 327.01 \\
+            $200\ \mathrm{K}$ & 320.31 & 323.08 & 376.22 & 383.60 \\
+            $250\ \mathrm{K}$ & 349.85 & 350.87 & 403.78 & 419.66 \\
+            $300\ \mathrm{K}$ & 364.43 & 371.29 & 413.39 & 441.88 \\
+            \midrule
+            \textbf{$\Delta h_e(T_s \to 300\ \mathrm{K})$} & \textbf{69.6514 kJ/kg} & \textbf{70.0216 kJ/kg} & \textbf{83.8862 kJ/kg} & \textbf{81.9346 kJ/kg} \\
+            平均比热 $\bar{c}_e$ & 235.49 $\mathrm{J/(kg\cdot K)}$ & 236.74 $\mathrm{J/(kg\cdot K)}$ & 283.61 $\mathrm{J/(kg\cdot K)}$ & 277.02 $\mathrm{J/(kg\cdot K)}$ \\
+            $[T_s,\, 50\ \mathrm{K}]$ 焓占比 & 1.33\% & 1.33\% & 1.69\% & 1.06\% \\
+            $[50,\, 200\ \mathrm{K}]$ 焓占比 & 48.78\% & 48.73\% & 50.53\% & 47.98\% \\
+            $[200,\, 300\ \mathrm{K}]$ 焓占比 & 49.89\% & 49.94\% & 47.78\% & 50.96\% \\
+            \bottomrule
+        \end{tabularx}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item 注：温区跨度 $\Delta T = 300 - 4.2238 = 295.7762\ \mathrm{K}$，平均比热 $\bar{c}_e = \Delta h_e / \Delta T$；QCS-L（SS~304）$1\,734.49\ \mathrm{kg}$ 整机总显热负荷为 $120.810\ \mathrm{MJ}$。
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth]{fig_2_1_ce_enthalpy.png}
+    \caption{典型超导磁体冷质量复合比热容 $c_e(T_e)$ 随温度变化曲线（a）与分温段累计蓄冷焓占比分布（b）}
+    \label{fig:ce_enthalpy}
+\end{figure}
+
+分析表~\ref{tab:composite_ce}~与图~\ref{fig:ce_enthalpy}~可归纳出三项对复温工艺极具指导意义的定量规律：第一，\textbf{低温段蓄冷量微弱、高温段负荷高度集中}：对于全部三类金属主导超导磁体，$50\ \mathrm{K}$ 以下深冷区的焓变仅占 $4.224\text{--}300\ \mathrm{K}$ 总复温热负荷的 \textbf{1.06\%--1.69\%}，\textbf{98.31\%--98.94\%} 的显热负荷集中在 $50\text{--}300\ \mathrm{K}$，其中 $200\text{--}300\ \mathrm{K}$ 单一高温区段即占据约一半（$47.78\%\text{--}50.96\%$），进一步定量印证了~\ref{subsec:coldmass_thermal_stress}~节所述显热高温端集中效应\cite{green2022}。第二，\textbf{重金属配重显著拉低单位质量复温负荷}：QCS-L 因含 $28.54\%$ 的高原子量低比热钨（$300\ \mathrm{K}$ 时比热仅 $136.0\ \mathrm{J/(kg\cdot K)}$），其总比焓变（$69.65\ \mathrm{kJ/kg}$）较 MSU 铜/不锈钢线圈（$83.89\ \mathrm{kJ/kg}$）与铁轭主导磁体（$81.93\ \mathrm{kJ/kg}$）低约 $15\%\text{--}17\%$。第三，\textbf{不锈钢牌号敏感性极低}：QCS-L 中不锈钢分别按 SS~304 与 SS~316 取值时，总比焓变相差仅 $0.3702\ \mathrm{kJ/kg}$（相对差异 \textbf{0.53\%}），表明工程估算中两类奥氏体不锈钢牌号差异对总耗氦量的影响可忽略不计。
+
+%---------------------------------------------------------------------------%
+\section{阶段二：磁体冷质量复温比消耗量计算}\label{sec:stage2_sigma}
+%---------------------------------------------------------------------------%
+
+\subsection{单一低温工程材料比消耗量基准}\label{subsec:single_materials}
+
+对照 Zong（2021）表~2 针对单一低温工程材料的系统列举方法\cite{zong2021}，将 8 种超导磁体常见组成材料在 $T_s \to 300\ \mathrm{K}$ 温区的积分比焓变 $\Delta h$ 与表~\ref{tab:he_gas_props}~中三个设定出口温度（$T_O = 4.224\ \mathrm{K}$、$50\ \mathrm{K}$、$200\ \mathrm{K}$）下的 $300\ \mathrm{K}$ 热氦气可用焓差代入式~\eqref{eq:stage2_sigma}，所得无因子比消耗量 $\sigma(T_O)$ 按比焓变由低到高汇总于表~\ref{tab:single_materials}。
+
+\begin{table}[!htbp]
+    \centering
+    \caption{单一典型低温材料复温（$T_s \to 300\ \mathrm{K}$，$T_{\mathrm{in}} = 300\ \mathrm{K}$）的比焓变与比消耗量}
+    \label{tab:single_materials}
+    \footnotesize
+    \setlength{\tabcolsep}{3.5pt}
+    \renewcommand{\arraystretch}{1.22}
+    \begin{tabularx}{\textwidth}{L{4.05cm} Z Z Z Z}
+        \toprule
+        材料名称及典型用途 & \makecell{$\Delta h(T_s \to 300\ \mathrm{K})$\\($\mathrm{kJ/kg}$)} & \makecell{$\sigma(T_O = 4.224\ \mathrm{K})$\\($\mathrm{kg\ GHe/kg}$)} & \makecell{$\sigma(T_O = 50\ \mathrm{K})$\\($\mathrm{kg\ GHe/kg}$)} & \makecell{$\sigma(T_O = 200\ \mathrm{K})$\\($\mathrm{kg\ GHe/kg}$)} \\
+        \midrule
+        钨 W（屏蔽/配重） & 27.9145 & 0.01809 & 0.02149 & 0.05368 \\
+        铌 Nb（超导芯材基体） & 59.3001 & 0.03843 & 0.04565 & 0.11404 \\
+        无氧铜 OFHC~Cu（稳定体） & 80.3369 & 0.05206 & 0.06185 & 0.15450 \\
+        $\alpha$-铁 Fe（导磁铁轭） & 81.1497 & 0.05258 & 0.06247 & 0.15606 \\
+        不锈钢 SS~304（氦容器/套环） & 92.1803 & 0.05973 & 0.07096 & 0.17727 \\
+        不锈钢 SS~316（氦容器/内筒） & 93.3008 & 0.06046 & 0.07183 & 0.17943 \\
+        玻纤环氧 G10（绝缘支撑） & 147.3920 & 0.09551 & 0.11347 & 0.28345 \\
+        铝合金 6061-T6（支撑/筒体） & 177.5394 & 0.11504 & 0.13667 & 0.34143 \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+由表~\ref{tab:single_materials}~可见，不同材料的单位质量复温耗气量跨度超过 6 倍：在理论最低出口 $T_O = 4.224\ \mathrm{K}$ 下，重金属钨仅需 $0.01809\ \mathrm{kg\ GHe/kg}$，常规超导磁体主体金属（Cu、Fe、SS~304/316）集中于 $0.05206\text{--}0.06046\ \mathrm{kg\ GHe/kg}$ 窄带内，而轻质高比热的玻纤环氧 G10 与铝合金 6061-T6 分别高达 $0.09551$ 与 $0.11504\ \mathrm{kg\ GHe/kg}$（在 $200\ \mathrm{K}$ 出口时铝合金更是达到 $0.34143\ \mathrm{kg\ GHe/kg}$）。因此，采用铝稳定体或大型铝合金支撑壳体的超导磁体（如部分探测螺线管磁体），其单位质量热氦复温消耗将显著高于传统铁轭/铜/不锈钢结构磁体。
+
+\subsection{复合超导磁体比消耗量与整机耗气估算}\label{subsec:composite_sigma}
+
+进一步对表~\ref{tab:scm_materials}~所列复合超导磁体冷质量（含 QCS-L 前、后两段独立液氦容器）应用式~\eqref{eq:stage2_sigma}，同时给出质量比消耗量 $\sigma$（$\mathrm{kg/kg}$）、标况体积比消耗量（$\mathrm{Nm^3/kg}$）以及对应实际整机冷质量尺度的总热氦气需求量，结果列于表~\ref{tab:composite_sigma}。
+
+\begin{table}[!htbp]
+    \centering
+    \caption{复合超导磁体在不同设定出口温度下的无因子比消耗量与整机耗气量汇总（$T_{\mathrm{in}} = 300\ \mathrm{K}$）}
+    \label{tab:composite_sigma}
+    \footnotesize
+    \setlength{\tabcolsep}{2.5pt}
+    \renewcommand{\arraystretch}{1.24}
+    \begin{tabularx}{\textwidth}{L{3.05cm} C{1.75cm} C{1.75cm} C{1.75cm} W}
+        \toprule
+        \makecell[l]{复合磁体对象\\（冷质量尺度）} & \makecell{$\sigma(4.224\ \mathrm{K})$\\$\mathrm{kg/kg}$\\$\mathrm{Nm^3/kg}$} & \makecell{$\sigma(50\ \mathrm{K})$\\$\mathrm{kg/kg}$\\$\mathrm{Nm^3/kg}$} & \makecell{$\sigma(200\ \mathrm{K})$\\$\mathrm{kg/kg}$\\$\mathrm{Nm^3/kg}$} & \makecell[l]{整机总氦气消耗量\\($4.224\,/\,50\,/\,200\ \mathrm{K}$)} \\
+        \midrule
+        \makecell[l]{\textbf{QCS-L 总体 (SS 304)}\\($1\,734.49\ \mathrm{kg}$)} & \makecell{\textbf{0.04513}\\0.2528} & \makecell{\textbf{0.05362}\\0.3004} & \makecell{\textbf{0.13395}\\0.7504} & \makecell[l]{\textbf{78.28 / 93.00 / 232.33 kg}\\($438.6 / 521.0 / 1\,301.6\ \mathrm{Nm^3}$)} \\
+        \makecell[l]{QCS-L 总体 (SS 316)\\($1\,734.49\ \mathrm{kg}$)} & \makecell{0.04537\\0.2542} & \makecell{0.05390\\0.3020} & \makecell{0.13466\\0.7544} & \makecell[l]{78.70 / 93.50 / 233.56 kg\\($440.9 / 523.8 / 1\,308.5\ \mathrm{Nm^3}$)} \\
+        \makecell[l]{\quad$\llcorner$ QCS-L 前容器\\ \quad($1\,460.99\ \mathrm{kg}$)} & \makecell{0.04296\\0.2407} & \makecell{0.05104\\0.2859} & \makecell{0.12750\\0.7143} & \makecell[l]{62.77 / 74.57 / 186.28 kg\\($351.6 / 417.7 / 1\,043.6\ \mathrm{Nm^3}$)} \\
+        \makecell[l]{\quad$\llcorner$ QCS-L 后容器\\ \quad($273.50\ \mathrm{kg}$)} & \makecell{0.05674\\0.3178} & \makecell{0.06740\\0.3776} & \makecell{0.16838\\0.9433} & \makecell[l]{15.52 / 18.43 / 46.05 kg\\($86.9 / 103.3 / 258.0\ \mathrm{Nm^3}$)} \\
+        \makecell[l]{\textbf{MSU 500 MeV 线圈}\\($6\,313.10\ \mathrm{kg}$)} & \makecell{\textbf{0.05436}\\0.3045} & \makecell{\textbf{0.06458}\\0.3618} & \makecell{\textbf{0.16132}\\0.9038} & \makecell[l]{\textbf{343.16 / 407.69 / 1\,018.44 kg}\\($1\,922.5 / 2\,283.9 / 5\,705.6\ \mathrm{Nm^3}$)} \\
+        \makecell[l]{\textbf{铁轭主导 (80\% Fe)}\\(以 $22.5\ \mathrm{t}$ 尺度为例)} & \makecell{\textbf{0.05309}\\0.2974} & \makecell{\textbf{0.06308}\\0.3534} & \makecell{\textbf{0.15757}\\0.8827} & \makecell[l]{\textbf{1\,194.57 / 1\,419.19 / 3\,545.30 kg}\\($6\,692.3 / 7\,950.7 / 19\,861.6\ \mathrm{Nm^3}$)} \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+对比表~\ref{tab:composite_sigma}~数据可知，就主基准 SuperKEKB QCS-L（SS~304）而言，当出口温度由最低下限 $4.224\ \mathrm{K}$ 提高至 $50\ \mathrm{K}$ 时，比消耗量由 $0.04513\ \mathrm{kg/kg}$ 增至 $0.05362\ \mathrm{kg/kg}$（增幅 $18.80\%$，整机耗气由 $78.28\ \mathrm{kg}$ 升至 $93.00\ \mathrm{kg}$）；而若出口温度升至 $200\ \mathrm{K}$，比消耗量激增至 $0.13395\ \mathrm{kg/kg}$（近理论下限的 3 倍，整机耗气高达 $232.33\ \mathrm{kg}$ / $1\,301.6\ \mathrm{Nm^3}$）。此外，同一恒温器内部不同分段亦存在显著差异：QCS-L 前容器因包含 $33.88\%$ 钨屏蔽体，其比消耗量（$0.04296\ \mathrm{kg/kg}$）明显低于不含钨、以不锈钢与铁为主的后容器（$0.05674\ \mathrm{kg/kg}$，高出约 $32.1\%$）。
+
+图~\ref{fig:stage2_scm_to}~给出了阶段二单材料与复合超导磁体比耗气量 $\sigma$ 随出口温度 $T_O$ 连续变化的全温区参数图谱。在图~\ref{fig:stage2_scm_to}（a）的 $T_{\mathrm{in}} = 300\ \mathrm{K}$ 基准下，六种典型低温材料的 $\sigma(T_O)$ 曲线保持近乎平行的对数垂向间距（由上至下依次为 Al~6061-T6、G10、SS~304、OFHC~Cu、Nb 与 W），出口温度越高，曲线在逼近 $T_O \to 300\ \mathrm{K}$ 时越发陡峭地发散。图~\ref{fig:stage2_scm_to}（b）进一步对比了 SuperKEKB~QCS-L、MSU~500~MeV 线圈与高比热参考上限 Al~6061-T6 在 $T_{\mathrm{in}} = 300\ \mathrm{K}$（实心标记）与升温进气 $T_{\mathrm{in}} = 350\ \mathrm{K}$（空心标记）下的差异：在整个 $T_O \in [4.224,\, 200]\ \mathrm{K}$ 区间，将进气温度提高 $50\ \mathrm{K}$ 可使三类对象的 $\sigma$ 一致下降 $14.40\%\text{--}33.30\%$（其中 QCS-L 在 $T_O = 200\ \mathrm{K}$ 处由 $0.13395$ 降至 $0.08934\ \mathrm{kg\ GHe/kg}$），同时将高温发散边界同步右推 $50\ \mathrm{K}$。
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth]{fig2_stage2_scm_vs_TO.pdf}
+    \caption{阶段二单一低温工程材料（a）及复合超导磁体在不同进气温度下（b）的比气体氦消耗量 $\sigma$ 随出口温度 $T_O$ 的变化}
+    \label{fig:stage2_scm_to}
+\end{figure}
+
+\subsection{不同初始温度在固定出口温度下的比耗气量参数图谱}\label{subsec:initial_temp_maps}
+
+围绕“热氦入口初始温度 $T_{\mathrm{in}}$”与“冷质初始温度 $T_c$”两类工程初始状态参数，图~\ref{fig:both_stages_tin}~与图~\ref{fig:stage2_tc_dual}~分别给出了固定代表性出口温度 $T_O$ 下两阶段复温比消耗量的连续演化特征。
+
+由图~\ref{fig:both_stages_tin}（a）可知，在阶段一液氦汽化过程中，当给定出口温度 $T_O$ 后，热氦气初始入口温度 $T_{\mathrm{in}}$ 越接近 $T_O$，可用温差与焓差 $[h_G(T_{\mathrm{in}}) - h_G(T_O)]$ 越趋近于零，比消耗量 $\Upsilon$ 迅速陡升；当 $T_{\mathrm{in}}$ 升至 $400\ \mathrm{K}$ 时，所有工况（$T_O = 4.224\text{--}250\ \mathrm{K}$）的 $\Upsilon$ 均收敛至 $0.00997\text{--}0.02639\ \mathrm{kg\ GHe/kg\ LHe}$ 极低区间。对于阶段二将 QCS-L 磁体由 $4.224\ \mathrm{K}$ 彻底复温至 $300\ \mathrm{K}$ 的过程（图~\ref{fig:both_stages_tin}（b）），物理上要求 $T_{\mathrm{in}} \ge 300\ \mathrm{K}$：当 $T_{\mathrm{in}}$ 由 $300\ \mathrm{K}$ 提温至 $400\ \mathrm{K}$ 时，低温出口工况（$T_O = 4.224\ \mathrm{K}$）的 $\sigma$ 温和下降 $25.18\%$（由 $0.04513$ 降至 $0.03377\ \mathrm{kg\ GHe/kg}$）；而对高温出口工况（$T_O = 200\ \mathrm{K}$、$250\ \mathrm{K}$ 与 $280\ \mathrm{K}$），$\sigma$ 分别骤降 $49.97\%$（$0.13395 \to 0.06702$）、$66.64\%$（$0.26789 \to 0.08938$）与 $83.32\%$（$0.66974 \to 0.11174\ \mathrm{kg\ GHe/kg}$，降幅接近 $6$ 倍）。可见，升高供气初温 $T_{\mathrm{in}}$ 在高温出口低换热效率区间具有显著的节气收益。
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth]{fig3_both_stages_vs_Tin.pdf}
+    \caption{固定出口温度 $T_O$ 下热氦初始入口温度 $T_{\mathrm{in}}$ 对阶段一液氦汽化（a）与阶段二 QCS-L 复温（b）比消耗量的影响}
+    \label{fig:both_stages_tin}
+\end{figure}
+
+进一步固定进气温度 $T_{\mathrm{in}} = 300\ \mathrm{K}$，仿照 Zong（2021）图~13 与图~14 关于装备初始温度的研究范式\cite{zong2021}，图~\ref{fig:stage2_tc_dual}~展示了阶段二 $\sigma$ 随超导磁体/设备初始温度 $T_c$ 变化的完整对偶图谱。因热力学第二定律约束冷质量升温过程必满足 $T_c \le T_O < 300\ \mathrm{K}$，任一固定 $T_O$ 曲线均物理截断于右端点 $T_c = T_O$，并无缝落在理论可逆下包络线 $T_O = T_c$（即对应各初始温度的最小比耗气量 $\sigma_{\min}(T_c)$）之上。由图~\ref{fig:stage2_tc_dual}（a）可见，对于 QCS-L 磁体，在 $T_c \le 50\ \mathrm{K}$ 深冷段由于固体蓄冷量仅占总焓变的 $1.33\%$，各固定 $T_O$ 曲线近乎水平；随后随着 $T_c$ 向 $T_O$ 逼近，$\Delta h_e(T_c \to 300\ \mathrm{K})$ 单调减小，其中 $T_O = 280\ \mathrm{K}$ 曲线由 $4.224\ \mathrm{K}$ 时的 $0.66974$ 降至 $280\ \mathrm{K}$ 端点处的 $0.06982\ \mathrm{kg\ GHe/kg}$。值得注意的是，与 Zong（2021）降温过程中 $\sigma_{\min}$ 随初始温度升高单调递增不同，复温可逆下包络线 $T_O = T_c$（空心圆圈曲线）仅在 $0.04513$（$T_c = 4.224\ \mathrm{K}$）至 $0.07006\ \mathrm{kg\ GHe/kg}$（$T_c = 296\ \mathrm{K}$）之间平缓抬升，并在 $T_c \to 300\ \mathrm{K}$ 极限下收敛至常温固气比热容比值 $c_e(300\ \mathrm{K})/c_{pf}(300\ \mathrm{K}) = 364.43/5\,193 \approx 0.07018\ \mathrm{kg\ GHe/kg}$。图~\ref{fig:stage2_tc_dual}（b）在统一坐标系下揭示了 Al~6061-T6、SS~304、OFHC~Cu、QCS-L 与 W 五类对象在 $T_O = 280\ \mathrm{K}$（实心标记）、$T_O = 200\ \mathrm{K}$（十字标记）及下包络极限 $T_O = T_c$（空心标记）三组参数束之间的清晰分层结构。
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth]{fig4_stage2_vs_Tc_zong_dual.pdf}
+    \caption{阶段二比消耗量 $\sigma$ 随设备初始温度 $T_c$ 在固定出口温度下的变化（Zong 2021 对偶图谱）：（a）QCS-L 单磁体多 $T_O$ 曲线与 $T_O = T_c$ 可逆下包络；（b）五类材料与磁体在三组 $T_O$ 束下的对比}
+    \label{fig:stage2_tc_dual}
+\end{figure}
+
+%---------------------------------------------------------------------------%
+\section{两阶段基准结果汇总与热力学边界讨论}\label{sec:summary_discussion}
+%---------------------------------------------------------------------------%
+
+\subsection{两阶段无因子比消耗量总汇总与体量比例对比}\label{subsec:grand_summary}
+
+综合~\ref{sec:stage1_lhe}~节与~\ref{sec:stage2_sigma}~节的计算成果，将常压 $300\ \mathrm{K}$ 进气条件下超导磁体两阶段复温（阶段一液氦汽化 + 阶段二冷质量复温）的无因子比消耗量与每吨冷质量工程换算指标统一汇总于表~\ref{tab:grand_summary}。
+
+\begin{table}[!htbp]
+    \centering
+    \caption{超导磁体两阶段热氦气复温无因子基准比消耗量总汇总（$T_{\mathrm{in}} = 300\ \mathrm{K}$）}
+    \label{tab:grand_summary}
+    \footnotesize
+    \setlength{\tabcolsep}{2.5pt}
+    \renewcommand{\arraystretch}{1.24}
+    \begin{tabularx}{\textwidth}{L{3.15cm} C{2.25cm} C{2.80cm} C{2.55cm} W}
+        \toprule
+        复温阶段与对象 & 出口温度 $T_O$ & 比消耗量（质量比） & 折合标况体积比 & 工程尺度参考换算 \\
+        \midrule
+        \textbf{阶段一：残余液氦汽化} & \makecell{$T_s = 4.2238\ \mathrm{K}$\\(理论下限)} & \makecell{\textbf{0.013325}\\$\mathrm{kg/kg\ LHe}$} & \makecell{0.07465\\$\mathrm{Nm^3/kg\ LHe}$} & \makecell[l]{$1.6613\ \mathrm{g/L\ LHe}$\\($0.00931\ \mathrm{Nm^3/L}$)} \\
+        \midrule
+        \multirow{3}{3.15cm}{\raggedright\textbf{阶段二：磁体复温}\\QCS-L 主基准\\($\Delta h_e = 69.65\ \mathrm{kJ/kg}$)}
+            & 4.2238 K (下限) & \textbf{0.04513} kg/kg & 0.2528 $\mathrm{Nm^3/kg}$ & 45.13 kg/t (252.8 $\mathrm{Nm^3/t}$) \\
+            & 50 K            & \textbf{0.05362} kg/kg & 0.3004 $\mathrm{Nm^3/kg}$ & 53.62 kg/t (300.4 $\mathrm{Nm^3/t}$) \\
+            & 200 K           & \textbf{0.13395} kg/kg & 0.7504 $\mathrm{Nm^3/kg}$ & 133.95 kg/t (750.4 $\mathrm{Nm^3/t}$) \\
+        \midrule
+        \multirow{3}{3.15cm}{\raggedright\textbf{阶段二：磁体复温}\\Cu/SS 及 Fe 基磁体\\($\Delta h_e = 81.9\text{--}83.9\ \mathrm{kJ/kg}$)}
+            & 4.2238 K (下限) & 0.0531--0.0544 kg/kg & 0.297--0.305 $\mathrm{Nm^3/kg}$ & 53.1--54.4 kg/t \\
+            & 50 K            & 0.0631--0.0646 kg/kg & 0.353--0.362 $\mathrm{Nm^3/kg}$ & 63.1--64.6 kg/t \\
+            & 200 K           & 0.1576--0.1613 kg/kg & 0.883--0.904 $\mathrm{Nm^3/kg}$ & 157.6--161.3 kg/t \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+为直观衡量阶段一与阶段二在真实大型超导磁体系统中的消耗体量比例，以 FRIB CIQT 冷铁磁体参数尺度（标称液氦存量 $2\,000\ \mathrm{L}$，合 $249.34\ \mathrm{kg}$；冷质量 $22.5\ \mathrm{t}$\cite{hasan2022}）为例进行两阶段叠加测算：若两阶段均按理论最低出口 $T_O = 4.224\ \mathrm{K}$ 计，阶段一液氦汽化仅需 \textbf{3.32 kg}（仅占两阶段总耗气量的 \textbf{0.277\%}），阶段二冷质量复温需 \textbf{1\,194.57 kg}，合计 \textbf{1\,197.89 kg}（$6\,710.9\ \mathrm{Nm^3}$）；若阶段二出口温度分别取 $50\ \mathrm{K}$ 与 $200\ \mathrm{K}$，阶段二耗气量升至 \textbf{1\,419.19 kg} 与 \textbf{3\,545.30 kg}，叠加阶段一 $3.32\ \mathrm{kg}$ 后总耗气量分别为 \textbf{1\,422.51 kg}（$7\,969.3\ \mathrm{Nm^3}$）与 \textbf{3\,548.62 kg}（$19\,880.2\ \mathrm{Nm^3}$），阶段一占比进一步降至 \textbf{0.234\%} 与 \textbf{0.094\%}。这一结果清晰表明：\textbf{在超导磁体热氦气复温全过程中，固体冷质量的显热复温占总用气量的绝对主导（$>99.7\%$），残余液氦汽化的直接用气占比不足 $0.3\%$}；但工程上仍须防范残液急剧闪蒸引起的局部超压问题。
+
+\subsection{第二定律约束与高温夹点发散效应}\label{subsec:pinch_divergence}
+
+上述常出口温度 $T_O$ 无因子计算给出了简洁直观的基准尺度，但在迈向“引入显热利用因子 $\alpha$ 与变出口温度 $T_O(T_e)$ 精细积分”的下一阶段建模之前，必须明确以下两条关键的热力学边界认识：
+
+（1）\textbf{常出口温度假设的第二定律物理界限与 Jensen 低估效应}：由式~\eqref{eq:temp_order}~可知，热力学第二定律要求复温全过程始终满足 $T_O \ge T_e$。因此，在整个 $4.224\text{--}300\ \mathrm{K}$ 温区内令 $T_O$ 恒等于 $4.224\ \mathrm{K}$ 仅为一个纯数学极值下界（物理上仅在冷质量仍处于 $T_e \le 4.224\ \mathrm{K}$ 瞬间才可能排出 $4.224\ \mathrm{K}$ 氦气）；同理，$T_O = 50\ \mathrm{K}$ 或 $200\ \mathrm{K}$ 也仅在 $T_e \le T_O$ 的温段内物理可达。即使将恒定 $T_O$ 理解为全过程的等效平均出口温度 $\bar{T}_O$，由于被积因子 $1/\left[h_G(T_{\mathrm{in}}) - h_G(T_O)\right]$ 关于 $T_O$ 为严格凸函数，依据 Jensen 不等式，采用常平均出口温度 $\bar{T}_O$ 代替真实单调递增的 $T_O(T_e)$ 必然系统性地\textbf{低估}实际复温耗气量。
+
+（2）\textbf{与 Zong (2021) 冷却方向相反的高温夹点对数发散效应}：在 Zong（2021）液氦降温问题中，传热温差夹点位于 $4.2\ \mathrm{K}$ 低温端，该处固体比热容 $c_e(4.2\ \mathrm{K}) \to 0$（较室温低近三个数量级），使得积分在低温端收敛有限\cite{zong2021}；而在 $300\ \mathrm{K}$ 热氦气复温过程中，夹点翻转至 $300\ \mathrm{K}$ 高温端，此时固体比热容 $c_e(300\ \mathrm{K})$ 恰好达到全温区最大值（例如 QCS-L 达 $364.43\ \mathrm{J/(kg\cdot K)}$），一旦考虑第二定律下的理想可逆极限 $T_O(T_e) = T_e$（$\alpha = 1$），分母 $h_G(300\ \mathrm{K}) - h_G(T_e) \to 0$ 将在 $T_e \to 300\ \mathrm{K}$ 处引发不可积的\textbf{对数发散}。
+
+为定量刻画这一高温夹点效应，以 QCS-L（SS~304）为对象，采用式~\eqref{eq:sigma_const_alpha}~对理想变出口极限 $T_O(T_e) = T_e$ 及截断出口模型 $T_O(T_e) = \max(T_{O,0},\, T_e)$ 进行高精度数值积分校核，所得结果列于表~\ref{tab:pinch_check}，并与常出口基准一并绘制于图~\ref{fig:sigma_pinch}。
+
+\begin{table}[!htbp]
+    \centering
+    \caption{QCS-L（SS~304）在第二定律变出口极限 $T_O(T_e) = T_e$ 下的比耗气量校核}
+    \label{tab:pinch_check}
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.22}
+    \begin{tabularx}{\textwidth}{C{1.45cm} C{2.9cm} C{1.65cm} C{1.95cm} W}
+        \toprule
+        \makecell{供气温度\\$T_{\mathrm{in}}$ ($\mathrm{K}$)} & 出口温度模型 $T_O(T_e)$ & \makecell{目标终温\\$T_{\mathrm{end}}$ ($\mathrm{K}$)} & \makecell{比耗气量 $\sigma$\\($\mathrm{kg\ GHe/kg}$)} & 物理特征与对比说明 \\
+        \midrule
+        300 & $T_O = T_e$（$\alpha = 1$） & 50 & 0.00068 & 深冷段蓄冷极小，耗气可忽略 \\
+        300 & $T_O = T_e$（$\alpha = 1$） & 200 & 0.04373 & 接近常出口 $4.224\ \mathrm{K}$ 下限 $0.04513$ \\
+        300 & $T_O = T_e$（$\alpha = 1$） & 290 & \textbf{0.19995} & $200\to 290\ \mathrm{K}$ 温段耗气骤增 $3.57$ 倍 \\
+        300 & $T_O = T_e$（$\alpha = 1$） & 295 & \textbf{0.24842} & 逼近夹点，仅最后 $5\ \mathrm{K}$ 增耗 $0.0485$ \\
+        300 & $T_O = T_e$（$\alpha = 1$） & 298 & \textbf{0.31260} & 对数发散加剧，$T_{\mathrm{end}} \to 300\ \mathrm{K}$ 时 $\sigma \to \infty$ \\
+        \midrule
+        300 & $T_O = \max(50,\, T_e)$ & 295 & 0.24845 & 与 $\max(4.224,\, T_e)$ 几乎重合（差 $0.01\%$） \\
+        300 & $T_O = \max(200,\, T_e)$ & 295 & 0.27181 & 仅提高 $200\ \mathrm{K}$ 以下出口，总量增加 $9.4\%$ \\
+        \midrule
+        \textbf{305} & $T_O = T_e$（$\alpha = 1$） & \textbf{300} & \textbf{0.25094} & 进气微加热 $5\ \mathrm{K}$，$300\ \mathrm{K}$ 积分收敛 \\
+        \textbf{310} & $T_O = T_e$（$\alpha = 1$） & \textbf{300} & \textbf{0.20465} & 进气加热 $10\ \mathrm{K}$，耗气较 $305\ \mathrm{K}$ 降 $18.4\%$ \\
+        \textbf{320} & $T_O = T_e$（$\alpha = 1$） & \textbf{300} & \textbf{0.16029} & 进气加热 $20\ \mathrm{K}$，耗气较 $305\ \mathrm{K}$ 降 $36.1\%$ \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth]{fig_2_2_sigma_pinch.png}
+    \caption{无因子常出口基准比消耗量对比（a）与 QCS-L 在变出口极限 $T_O(T_e) = T_e$ 下的高温夹点发散及提温进气收敛特性（b）}
+    \label{fig:sigma_pinch}
+\end{figure}
+
+由表~\ref{tab:pinch_check}~与图~\ref{fig:sigma_pinch}（b）可以清晰看出：在 $T_{\mathrm{in}} = 300\ \mathrm{K}$ 与理想变出口极限 $T_O(T_e) = T_e$ 下，将 QCS-L 从 $4.224\ \mathrm{K}$ 复温至 $200\ \mathrm{K}$ 仅需 $0.04373\ \mathrm{kg/kg}$，但继续复温至 $290\ \mathrm{K}$、$295\ \mathrm{K}$ 和 $298\ \mathrm{K}$ 时耗气量分别跃升至 \textbf{0.19995}、\textbf{0.24842} 和 \textbf{0.31260 kg/kg}（远超常出口 $4.224\ \mathrm{K}$ 数学下限 $0.04513\ \mathrm{kg/kg}$），足见复温末段对总用气量的压倒性影响；同时，对比 $T_O = \max(50,\, T_e)$ 与 $T_O = \max(4.224,\, T_e)$ 在 $295\ \mathrm{K}$ 处的差值仅 $0.01\%$，再次证明 $50\ \mathrm{K}$ 以下深冷区的换热效率对全过程总耗氦量几乎没有影响。若工程上要求将磁体彻底复温至 $300\ \mathrm{K}$，则须适度提高供气温度以消除热端奇点：当 $T_{\mathrm{in}}$ 分别取 $305\ \mathrm{K}$、$310\ \mathrm{K}$ 与 $320\ \mathrm{K}$ 时，$T_O = T_e$ 理想极限积分均收敛至有限值，分别为 \textbf{0.25094}、\textbf{0.20465} 和 \textbf{0.16029 kg/kg}（提高 $20\ \mathrm{K}$ 进气温度即可使理论耗氦量降低 $36.1\%$）。以上定量边界认识直接指明了后续引入显热利用因子 $\alpha$、构建分段变出口温度模型 $T_O(T_e)$ 以及耦合 $\Delta T_{\max}$ 爬坡供气约束（见式~\eqref{eq:tin_ramp}）的核心建模方向。

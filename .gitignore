@@ -1,0 +1,36 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS, Office & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# LaTeX build artifacts
+LaTeX/Build/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local overrides & temporary files
+.env
+*.tmp

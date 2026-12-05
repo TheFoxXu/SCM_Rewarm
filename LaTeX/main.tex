@@ -1,0 +1,74 @@
+%---------------------------------------------------------------------------%
+%-                                                                         -%
+%-           超导磁体复温过程相关的计算（国科大 ucasthesis 模板）           -%
+%-                                                                         -%
+%---------------------------------------------------------------------------%
+%- 模板来源：GitHub mohuangrui/ucasthesis（中国科学院大学学位论文 LaTeX 模板）
+%- 文件分类：
+%-   main.tex                          主控文件
+%-   Style/                            国科大模板类与宏包（ucasthesis/artratex）
+%-   Tex/Chap_01_Background.tex        第 1 章 复温的背景
+%-   Tex/Chap_02_ThermodynamicModel.tex 第 2 章 热氦气复温热力学模型与无因子基准计算
+%-   Biblio/ref.bib                    GB/T 7714—2015 参考文献 BibTeX 库
+%-   Img/                              300 DPI 技术插图
+%-   Build/                            编译中间文件归档目录
+%-   ../PDF/超导磁体复温过程相关的计算.pdf  独立成品 PDF 输出
+%- 编译方式：运行 ./build.sh（XeLaTeX + BibTeX + XeLaTeX × 2）
+%---------------------------------------------------------------------------%
+\documentclass[oneside]{Style/ucasthesis}%
+%---------------------------------------------------------------------------%
+%->> 宏包与样式配置
+%---------------------------------------------------------------------------%
+\usepackage[super,list,table,math]{Style/artratex}% 上标引用、列表、三线表与数学扩展
+\usepackage{Style/artracom}% ucasthesis 官方自定义命令
+\usepackage{threeparttable}% 学术三线表表注对齐
+\usepackage{xurl}% 参考文献中长 DOI/URL 自动断行
+\usepackage{makecell}% 表格单元格规范换行
+
+%- 公式、图表编号采用“章-序号”形式，与 Word 稿件保持完全一致
+\renewcommand{\theequation}{\thechapter-\arabic{equation}}
+\renewcommand{\thefigure}{\thechapter-\arabic{figure}}
+\renewcommand{\thetable}{\thechapter-\arabic{table}}
+
+%- 表格列居中/左对齐实用宏
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Z}{>{\centering\arraybackslash}X}
+\newcolumntype{W}{>{\raggedright\arraybackslash}X}
+
+%- 柔和弹性断行，避免中英混排与行内公式行尾溢出
+\setlength{\emergencystretch}{1.8em}
+
+%- 调整目录深度以完整呈现三级标题（1.1.1 / 2.1.1）
+\setcounter{tocdepth}{2}%
+%---------------------------------------------------------------------------%
+%->> 文档元信息（用于页眉、目录与 PDF 书签）
+%---------------------------------------------------------------------------%
+\title{超导磁体复温过程相关的计算}%
+\author{}%
+\DEGREE{Doctor}% 抑制类文件学位类型警告，不生成完整学位论文封面
+%---------------------------------------------------------------------------%
+%->> 正文开始
+%---------------------------------------------------------------------------%
+\begin{document}
+
+%- 前置目录（如需直接并入完整学位论文正文，可注释以下三行）
+\frontmatter%
+\intobmk*{\cleardoublepage}{\texorpdfstring{\contentsname}{目录}}%
+\tableofcontents%
+
+%- 正文章节
+\mainmatter%
+\input{Tex/Chap_01_Background}%
+\input{Tex/Chap_02_ThermodynamicModel}%
+
+%- 参考文献（GB/T 7714—2015 顺序编码制）
+\backmatter%
+\intotoc*{\cleardoublepage}{\bibname}%
+\begingroup
+\raggedright% 避免长 DOI/URL 导致行尾溢出
+\bibliography{Biblio/ref}%
+\endgroup
+
+\end{document}
+%---------------------------------------------------------------------------%
